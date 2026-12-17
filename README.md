@@ -12,7 +12,7 @@ Un comercio ecuatoriano quiere cobrar **USD 40** por internet. En nuestro supues
 
 ## Tres recorridos
 
-En Obsidian, abre [[Mapa-de-debida-diligencia.canvas]]. Pulsa **Mayús + 1** para encuadrar el mapa y **Mayús + 2** para ampliar la selección. Sigue cada fila de izquierda a derecha. Abre la nota y pulsa su cita para consultar la fuente original con conexión a internet.
+En Obsidian, abre [[Mapa-de-debida-diligencia.canvas]]. Pulsa **Mayús + 1** para encuadrar el mapa y **Mayús + 2** para ampliar la selección. Sigue cada fila de izquierda a derecha. Abre la nota desde la tarjeta o desde la tabla siguiente y pulsa su cita para consultar la fuente original con conexión a internet.
 
 | Proceso | Norma | Riesgo | Acción | Cómo verificar |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@ El primer recorrido exige cotejar la resolución, el catastro y la configuració
 
 Integrantes de GP 2 · E. E. A. C., D. E. B. G., R. D. C. T., E. D. G. R., C. O. P. L. y M. S. T. L.
 
-**Publicación en red social pendiente.** El grupo aún debe añadir aquí la URL pública del mensaje. [[Difusion]] incluye la pieza visual, el texto y las instrucciones para compartir el expediente por Teams. [[Guion]] distribuye los 16 minutos de exposición y los 4 de defensa.
+**Publicación en red social pendiente.** El enlace permanente se incorporará cuando el grupo publique el cartel. [[Difusion]] incluye la pieza visual, el texto y las instrucciones para compartir el expediente por Teams. [[Guion]] distribuye los 16 minutos de exposición y los 4 de defensa.
 
 ## Abrir y comprobar la copia
 

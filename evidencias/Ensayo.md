@@ -12,8 +12,10 @@ Desde la carpeta de la bóveda, con Python 3.9 o posterior, ejecutar `python3 he
 | Coinciden la ficha y el diseño | CONTINUAR REVISIÓN | Aún faltan los demás controles de [[V01-Permiso]], [[V02-Trazas]] y [[V03-Prueba]] |
 | El emisor autorizó el pedido de USD 40, sin constancia de abono | PENDIENTE DE LIQUIDACIÓN | [[P01-Pasarela]] y lección de [[C01-Caso]] |
 | Existe abono confirmado para el mismo pedido autorizado | ACREDITADA | Se exige un segundo hecho verificable |
+| No se ha recibido autorización ni abono | SIN AUTORIZAR | Evitar que la ausencia de registros se interprete como éxito |
+| Cambia referencia, importe neto, moneda o comercio | REVISAR | El abono debe corresponder al mismo pedido |
 | Aparece un abono sin autorización conocida | REVISAR | Conciliar antes de afirmar el resultado |
 
-**Alcance.** Los once casos comprueban una regla didáctica. La ficha presupone una lectura correcta del acto. En la operación habría que autenticarlo, comprobar los registros de publicación, alta y pago, contrastar el abono con el adquirente y probar los canales de comunicación. Las pruebas locales no certifican que esas tareas se hayan ejecutado.
+**Alcance.** Los dieciséis casos comprueban reglas didácticas. Se simula un solo pago completo sin comisiones, por lo que el abono esperado es de 4.000 centavos de USD. Si se pactaran comisiones, habría que calcular el neto y conciliarlo con el adquirente. La ficha presupone una lectura correcta del acto. En la operación habría que autenticarlo, comprobar los registros de publicación, alta y pago, contrastar el abono con el adquirente y probar los canales de comunicación. Las pruebas locales no certifican que esas tareas se hayan ejecutado.
 
 [[README]] · [[A01-Acceso]] · [[Guion]]

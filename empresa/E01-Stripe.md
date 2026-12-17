@@ -32,6 +32,8 @@ El [acuerdo de tratamiento de Stripe · anexo Stripe Data Security, Personnel Ed
 | Datos | Privacidad, seguridad, soporte, proveedores de nube y antifraude | Inventario de campos, finalidades, accesos, países y plazos de borrado |
 | Alta | Comercial, jurídico, representante e integrador del comercio | Poderes, contrato local, licencia y registro de aceptación |
 
+Para decidir entre operar con autorización propia y licenciar el programa a un tercero, comparar las responsabilidades y el control del servicio en [[D01-Prioridad]].
+
 ## Por dónde continuar
 
 1. [[P01-Pasarela]] sigue la orden de cobro hasta el adquirente.

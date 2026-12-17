@@ -1,5 +1,6 @@
 """Crea un ZIP de la bóveda, sin historiales ni perfiles de trabajo."""
 from pathlib import Path
+from io import BytesIO
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from argparse import ArgumentParser
 import sys
@@ -27,22 +28,35 @@ def crear(salida, integrantes):
     if integrantes and RAIZ in integrantes.resolve().parents:
         raise ValueError("El listado privado debe estar fuera del repositorio")
     subprocess.run([sys.executable, str(RAIZ / "herramientas" / "valida.py")], check=True)
-    with ZipFile(salida, "x") as z:
+    lista = []
+    if integrantes:
+        for linea in integrantes.read_text(encoding="utf-8-sig").splitlines():
+            nombre = " ".join(linea.lstrip("-* •").split())
+            if not nombre:
+                raise ValueError("Hay una línea sin nombre en la lista de integrantes")
+            lista.append(nombre)
+        if len(lista) != 6 or len(set(n.casefold() for n in lista)) != 6:
+            raise ValueError("Se requieren seis integrantes distintos")
+    # Comprobar todo el contenido antes de crear el archivo de destino.
+    memoria = BytesIO()
+    with ZipFile(memoria, "w") as z:
         for ruta in archivos():
             if ruta.is_symlink() or not ruta.is_file():
                 raise ValueError(str(ruta))
             datos = ruta.read_bytes()
             if integrantes and ruta.name == "README.md":
-                nombres = integrantes.read_text(encoding="utf-8").strip().splitlines()
-                if len(nombres) != 6 or datos.count(INICIALES.encode()) != 1:
-                    raise ValueError("Se esperan seis líneas y una lista de iniciales en el README")
-                datos = datos.replace(INICIALES.encode(), "\n".join(nombres).encode())
+                if datos.count(INICIALES.encode()) != 1:
+                    raise ValueError("No se localizó la lista pública de iniciales en el README")
+                personas = "\n".join("- " + n for n in lista).encode()
+                datos = datos.replace(INICIALES.encode(), personas)
             entrada = ZipInfo(CARPETA + "/" + ruta.relative_to(RAIZ).as_posix(), (2026, 12, 17, 0, 0, 0))
             entrada.external_attr = 0o100644 << 16
             z.writestr(entrada, datos, compress_type=ZIP_DEFLATED, compresslevel=9)
-    with ZipFile(salida) as z:
+    with ZipFile(memoria) as z:
         if z.testzip() is not None:
             raise ValueError("Error de integridad del ZIP")
+        with salida.open("xb") as archivo:
+            archivo.write(memoria.getbuffer())
         print(f"{salida.name} · {len(z.namelist())} archivos")
 
 

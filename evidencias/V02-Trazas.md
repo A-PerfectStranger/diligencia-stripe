@@ -20,6 +20,10 @@ Privacidad custodia el inventario y los contratos reales que se exigirían. Revi
 
 Para transferencias por adecuación o garantías, cotejar el calendario y borrador del reporte consolidado anual a la SPDP para el primer trimestre. Una vez exigible, verificar el acuse y conciliarlo con las operaciones. Conservar el respaldo de legalidad y legitimidad al menos tres años. Este mínimo se refiere a documentos justificativos. Separar el archivo de diligencia y transacciones sujeto a diez años por prevención de lavado según [[N08-Pagos]], art. 48 de la ley sectorial.
 
+**Gobernanza.** Cotejar la designación e inscripción del delegado, su independencia y la decisión motivada sobre la evaluación de impacto. Si existe probable alto riesgo, requerimiento de la autoridad o evaluación automatizada en los términos del art. 42.a, comprobar que la evaluación y las mitigaciones precedan al uso de datos reales (LOPDP, arts. 42 y 47–49).
+
+**Simulacro.** Ensayar una caída que retrase cobros y, por separado, un acceso no autorizado a datos. Según [[N07-Ciberseguridad]], comparar hora de detección, momento de constancia, riesgo, clasificación del servicio y decisiones. Exigir por cada vía el destinatario correcto, borrador y hora dentro del límite o fundamento de la exclusión. Un aviso tardío o sin justificación impide cerrar la prueba. Si una persona reporta el incidente, preparar también un borrador público de apertura, evolución y cierre sin datos identificables ni información reservada (Ley Fintech, art. 6.8). No publicar ni enviar comunicaciones simuladas.
+
 **Umbral.** Cero accesos o campos fuera de lo aprobado y expediente completo por flujo. Si falla, Seguridad corta el acceso, Privacidad evalúa el alcance y se repite toda la prueba tras corregir. Registrar en acta la fecha, versión, resultado y referencia protegida de los soportes.
 
 [[H02-Transferencia]] · [[D01-Prioridad]] · [[README]] · [[Fuentes]]

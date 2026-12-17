@@ -27,10 +27,21 @@ def revisar(permiso: Optional[Permiso]) -> str:
     return "CONTINUAR REVISIÓN"
 
 
-def estado(autorizada: bool, liquidacion_confirmada: bool) -> str:
-    if not autorizada:
-        return "REVISAR" if liquidacion_confirmada else "SIN AUTORIZAR"
-    return "ACREDITADA" if liquidacion_confirmada else "PENDIENTE DE LIQUIDACIÓN"
+@dataclass(frozen=True)
+class Movimiento:
+    referencia: str
+    centavos_netos: int
+    moneda: str
+    comercio: str
+
+
+def estado(orden: Optional[Movimiento], abono: Optional[Movimiento]) -> str:
+    """Conciliar un pedido autorizado y su abono confirmado. Solo pagos completos."""
+    if orden is None:
+        return "REVISAR" if abono is not None else "SIN AUTORIZAR"
+    if abono is None:
+        return "PENDIENTE DE LIQUIDACIÓN"
+    return "ACREDITADA" if orden == abono else "REVISAR"
 
 
 class Ensayo(unittest.TestCase):
@@ -60,14 +71,32 @@ class Ensayo(unittest.TestCase):
     def test_coincidencia_solo_abre_revision(self):
         self.assertEqual(revisar(self.ficha), "CONTINUAR REVISIÓN")
 
+    pedido = Movimiento("PEDIDO-01", 4000, "USD", "TIENDA-A")
+
     def test_autorizacion_sin_abono(self):
-        self.assertEqual(estado(True, False), "PENDIENTE DE LIQUIDACIÓN")
+        self.assertEqual(estado(self.pedido, None), "PENDIENTE DE LIQUIDACIÓN")
 
     def test_abono_confirmado(self):
-        self.assertEqual(estado(True, True), "ACREDITADA")
+        abono = Movimiento("PEDIDO-01", 4000, "USD", "TIENDA-A")
+        self.assertEqual(estado(self.pedido, abono), "ACREDITADA")
 
     def test_eventos_incoherentes(self):
-        self.assertEqual(estado(False, True), "REVISAR")
+        self.assertEqual(estado(None, self.pedido), "REVISAR")
+
+    def test_falta_autorizacion(self):
+        self.assertEqual(estado(None, None), "SIN AUTORIZAR")
+
+    def test_otro_pedido(self):
+        self.assertEqual(estado(self.pedido, replace(self.pedido, referencia="PEDIDO-02")), "REVISAR")
+
+    def test_otro_importe(self):
+        self.assertEqual(estado(self.pedido, replace(self.pedido, centavos_netos=3999)), "REVISAR")
+
+    def test_otra_moneda(self):
+        self.assertEqual(estado(self.pedido, replace(self.pedido, moneda="EUR")), "REVISAR")
+
+    def test_otro_comercio(self):
+        self.assertEqual(estado(self.pedido, replace(self.pedido, comercio="TIENDA-B")), "REVISAR")
 
 
 if __name__ == "__main__":

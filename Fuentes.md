@@ -8,11 +8,11 @@ En cada sección se enlazan los documentos originales o sus copias en portales i
 
 - [Junta · Codificación de Resoluciones de Política Monetaria y Operaciones del Banco Central del Ecuador, JPRM-2025-006-M, arts. 90, 165–167, 180–184 y 215–217](https://www.bce.fin.ec/wp-content/uploads/JPRM/resoluciones/CODIFICACION-JPRM-2025-006-M.pdf)
 - [BCE · Código Orgánico Monetario y Financiero, libro I, arts. 103–115, 433 y 436, reforma del 13 de octubre de 2025](https://www.bce.fin.ec/wp-content/uploads/BCE/normativa/Codigo-Organico-Monetario-Financiero-Libro-1.pdf)
-- [BCE · Norma para la autorización, vigilancia y supervisión de los partícipes del Sistema Auxiliar de Pagos, BCE-GG-024-2024, arts. 3–4, 11–14 y 23–24](https://www.bce.fin.ec/wp-content/uploads/BCE/sistemas_auxiliares/BCE-GG-024-2024.pdf)
+- [BCE · Norma para la autorización, vigilancia y supervisión de los partícipes del Sistema Auxiliar de Pagos, BCE-GG-024-2024, arts. 3–4, 8, 11–14 y 23–24](https://www.bce.fin.ec/wp-content/uploads/BCE/sistemas_auxiliares/BCE-GG-024-2024.pdf)
 - [BCE · Catastro de partícipes del sistema auxiliar, sección 1, corte del 10 de diciembre de 2026](https://www.bce.fin.ec/wp-content/uploads/BCE/sistemas_auxiliares/Catastro-PSAP-SEDPE-autorizadas.pdf)
-- [Ley Orgánica para el Desarrollo, Regulación y Control de los Servicios Financieros Tecnológicos · arts. 3–5 y 7–8](https://www.asambleanacional.gob.ec/es/system/files/ro-215-2do-supl-22-12-2022.pdf)
+- [Ley Orgánica para el Desarrollo, Regulación y Control de los Servicios Financieros Tecnológicos · arts. 3–8](https://www.asambleanacional.gob.ec/es/system/files/ro-215-2do-supl-22-12-2022.pdf)
 - [Registro Oficial · Publicación de BCE-GG-024-2024, RO 678, tercer suplemento, 7 de noviembre de 2024](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMzNmM2M5NWQtOTg3Ny00YzIxLWE2N2ItNzJmMjJiYmZmODViLnBkZiJ9)
-- [JPRFM-2026-048-T · art. 3, norma de tarjetas, arts. 5 y 17](https://www.bce.fin.ec/wp-content/uploads/JPRFM/resoluciones/JPRFM-2026-048-T.pdf)
+- [JPRFM-2026-048-T · art. 3, norma de tarjetas, arts. 5, 17, 58–59 y reforma del art. 90.4](https://www.bce.fin.ec/wp-content/uploads/JPRFM/resoluciones/JPRFM-2026-048-T.pdf)
 - [Superintendencia de Bancos · Calificación de servicios auxiliares, libro I, título II, cap. III, arts. 1–2](https://www.superbancos.gob.ec/bancos/descargas/20979/)
 
 Volver a [[N08-Pagos]].
@@ -73,7 +73,7 @@ Volver a [[N02-Datos]].
 
 ## Comercio electrónico, representación y contratos
 
-- [Asamblea Nacional · Código de Comercio, RO 497 de 2019, arts. 22, 50–52, 74–76, 238–246 y 673–677](https://www.asambleanacional.gob.ec/es/system/files/ro_codigo_de_comercio.pdf)
+- [Asamblea Nacional · Código de Comercio, RO 497 de 2019, arts. 22, 35, 37, 50–52, 74–76, 238–246 y 673–677](https://www.asambleanacional.gob.ec/es/system/files/ro_codigo_de_comercio.pdf)
 - [Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos · Ley 67](https://www.arcotel.gob.ec/wp-content/uploads/2023/11/22_ley_de_comercio_electronico_firmas_y_mensajes_de_datos.pdf)
 - [Reglamento General a la Ley de Comercio Electrónico, Decreto Ejecutivo 3496, arts. 1–3, 6–7 y 9](https://www.arcotel.gob.ec/wp-content/uploads/2026/08/2.1-REGLAMENTO-A-LA-LEY-DE-COMERCIO-ELECTRONICO-2023.pdf)
 - [Ley Orgánica de Telecomunicaciones · disposición final cuarta, RO 439, tercer suplemento, 18 de febrero de 2015](https://www.asambleanacional.gob.ec/es/system/files/ro_ley_organica_de_telecomunicaciones_ro_439_tercer_suplemento_del_18-02-2015.pdf)

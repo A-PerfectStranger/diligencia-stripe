@@ -11,7 +11,9 @@
 
 Codex coordinó la investigación, redactó y revisó notas, generó el mapa y sus comprobaciones, preparó el cartel y organizó el guion. Las consultas registradas son intercambios de la dirección automatizada con dos agentes especializados que recibieron por separado el mismo encargo escrito. Los prompts proceden de esa coordinación. No se atribuyen esos mensajes a estudiantes ni se presupone una revisión humana ya ejecutada.
 
-El contexto compartido resumía la consigna, la matriz de puntos y el escenario de [[E01-Stripe]]. La copia literal se conserva en [[Contexto-IA]]. Los nombres de archivos de trabajo incluidos en las transcripciones identifican el contexto original de la consulta. No hace falta acceder a esas rutas para leer la bóveda. Las fuentes consultables se reúnen en [[Fuentes]].
+El contexto compartido resumía la consigna, la matriz de puntos y el escenario de [[E01-Stripe]]. El texto se conserva en [[Contexto-IA]]. Los nombres de archivos de trabajo incluidos en las transcripciones identifican el contexto original de la consulta. No hace falta acceder a esas rutas para leer la bóveda. Las fuentes consultables se reúnen en [[Fuentes]].
+
+**Procedencia.** Los prompts y mensajes recibidos se transcribieron del intercambio visible en Codex. El encargo común y los diez aportes se cotejaron con sus archivos de trabajo, normalizando espacios y saltos finales. Los aportes conservan su propio orden. No se dispone de una exportación independiente que autentique la conversación completa o permita intercalar todos los mensajes con hora exacta.
 
 Una interrupción de la sesión obligó a retomar las consultas. Cada ficha distingue los mensajes de seguimiento, fragmentos de respuesta usados y decisiones incorporadas. Los informes internos de control de calidad se conservan fuera de la entrega. El grupo debe contrastar las fuentes al defender el caso y evitar atribuir a Stripe la ejecución de los controles propuestos.
 

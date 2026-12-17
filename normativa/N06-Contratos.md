@@ -16,6 +16,8 @@ Si se licencia código a un comercio, documentar el alcance escrito según [[N05
 - **Con el comercio.** Explicitar niveles de servicio y responsabilidades, tiempos aplicables, alcance y canales. Informar tarifas, comisiones y políticas de atención y datos. Al invocar la calidad de partícipe para ofrecer pagos, consignar el servicio autorizado y la fecha de autorización, como confirma la [Codificación JPRM-2025-006-M, art. 182](https://www.bce.fin.ec/wp-content/uploads/JPRM/resoluciones/CODIFICACION-JPRM-2025-006-M.pdf). Contrastar con [[V01-Permiso]].
 - **Con quien trata datos.** En contratos celebrados en Ecuador que comporten tratamiento, incorporar cláusulas claras sobre roles, bases, finalidades, derechos, seguridad, conservación y transferencias. La [Resolución SPDP-SPD-2025-0006-R, arts. 1–4 y general primera](https://www.spdp.gob.ec/wp-content/uploads/2026/11/06.01.01-SPDP-SPD-2025-0006-R-clausulas-para-contratos-en-Ecuador-signed.pdf), vigente desde su suscripción el 30 de abril de 2025, obliga a incluirlas y deja opcional el modelo del anexo I. El contrato no basta para habilitar cada destino de [[H02-Transferencia]].
 
+Si el cliente fuera una entidad pública, examinar el objeto real, los recursos y los documentos en poder de la empresa según [[N04-Transparencia]]. Una licencia y una delegación de servicio público tienen consecuencias distintas.
+
 ## Qué negociar y cómo probarlo
 
 | Situación | Propuesta del proveedor | Protección del comercio contratante |

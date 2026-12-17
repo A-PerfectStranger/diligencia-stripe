@@ -8,6 +8,8 @@ El art. 3 de la [Ley Orgánica de Transparencia y Acceso a la Información Públ
 
 Antes de abrir [[P03-Alta]], Jurídico debería revisar el libro de socios, los contratos, el flujo de fondos y el inventario de documentos. Buscaría participación estatal (b), recepción, intermediación o manejo de recursos públicos (c), delegación, concesión o gestión contractual de servicios públicos (d) y posesión de información pública (i). **Pendiente de confirmar** si un tercero entregaría archivos públicos a la plataforma. El art. 8.i obliga a mirar qué documentos custodia y cómo se produjeron, aun siendo privada.
 
+La exclusión de la LOTAIP en este supuesto deja vigentes obligaciones sectoriales, como la trazabilidad pública de la gestión de incidentes y vulnerabilidades del art. 6.8 de la Ley Fintech, desarrollada en [[N07-Ciberseguridad]].
+
 ## Si un municipio contrata la plataforma
 
 Si la sociedad pasa a administrar por contrato un servicio público, se activa el art. 8.d. Si solo conserva un expediente público, examinar el art. 8.i. El deber de publicación mensual del art. 19 incluye el literal d y su lista no recoge por sí solos los literales c o i. Hay que revisar las directrices de la Defensoría del Pueblo para privados en cada supuesto.

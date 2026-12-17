@@ -2,7 +2,7 @@
 
 **Objetivo.** Elegir una primera acción y comprobar si el caso comparable aporta una prueba que pueda cambiar la decisión de apertura de la pasarela.
 
-**Herramienta, modelo y fecha.** Codex, 17 de diciembre de 2026 (UTC). La interfaz de delegación mostró el nombre del agente `riesgo` sin una selección explícita de modelo. Heredó el modelo de Codex. No se usó una API configurada por el grupo ni se ajustaron parámetros de generación.
+**Herramienta, modelo y fecha.** Codex, basado en GPT-6 según la identificación de la sesión de origen, 17 de diciembre de 2026 (UTC). La interfaz de delegación mostró el nombre del agente `riesgo` sin una selección explícita de modelo. Heredó el modelo de Codex. No se usó una API configurada por el grupo ni se ajustaron parámetros de generación.
 
 **Configuración y contexto.** Consulta independiente sin historial de la conversación principal. Archivos de trabajo, ejecución de comandos, descarga de documentos públicos por HTTPS y lectura de PDF. Se suministró [[Contexto-IA]]. Durante el intercambio se recibieron precisiones jurídicas, transcritas en [[Aportes-IA]]. No se añadieron instrucciones personalizadas fuera del material y los mensajes consignados.
 
@@ -56,7 +56,17 @@ Conservaré en mensajes.txt los mensajes que lleguen. Ya hay seis, recibí un s�
 Continúa tras la interrupción. Ya están C01, D01, H01, A01, V01. Completa ahora H02, A02, V02 y H03, A03, V03 siguiendo /workspace/scratch/encargo.md y tus investigaciones previas en /workspace/scratch/riesgo. No hagas Git. Devuelve síntesis breve de la prioridad, alternativa descartada y prueba decisiva.
 ```
 
-Se omiten las consultas de terminal y las salidas de cierre posteriores. Las respuestas transcritas son los mensajes de avance seleccionados, no el texto final editado de las notas.
+**Respuesta final literal del agente**
+
+```text
+**Prioridad.** Cerrar la oferta, el alta y los cobros reales hasta acreditar la autorización expresa del BCE. El art. 113 del COMF alcanza incluso la oferta sin permiso.
+
+**Alternativa descartada.** Licenciar solo el software obligaría a ceder la operación y la relación comercial de pagos a otro proveedor, cambiando el objetivo de EC-1.
+
+**Prueba decisiva.** Contrastar titular, servicio, medio y canal del acto con el catastro y la configuración. Ensayar que una solicitud pendiente, un permiso ajeno o un servicio distinto bloqueen la apertura. Las tres rutas siguen sin verificar porque faltan evidencias internas.
+```
+
+Se omiten las consultas de terminal y los avisos de progreso sobre archivos pendientes entre la reanudación y el cierre. Los mensajes anteriores reproducen los avances seleccionados y el cierre. Las notas incorporan las revisiones posteriores.
 
 ## Contraste y decisión incorporada por GP 2
 
