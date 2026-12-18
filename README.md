@@ -39,7 +39,13 @@ El primer recorrido exige cotejar la resolución, el catastro y la configuració
 
 **GP 2** · Debida diligencia en la industria del software · Revisión documental del 17 y 18 de diciembre de 2026, UTC · [[Informe-de-cumplimiento]]
 
-Integrantes de GP 2 · E. E. A. C., D. E. B. G., R. D. C. T., E. D. G. R., C. O. P. L. y M. S. T. L.
+Integrantes de GP 2: 
+- EDUARDO EMMANUEL ARCOS CONSTANTE
+- DAYANNA ELIZABETH BRAVO GRANDA
+- RONNY DAMIAN CARTAGENA TOAQUIZA
+- ESTEBAN DAVID GOMEZ ROCHA
+- CLAUDIO OMAR PEÑAHERRERA LLULLUNA
+- MARCELO SEBASTIAN TORRES LOOR
 
 [Publicación de GP 2 en X](https://x.com/43s1r1000/status/2133761914152878442). [[Difusion]] incluye la pieza visual, el texto y las instrucciones para compartir el expediente por Teams. [[Guion]] distribuye los 16 minutos de exposición y los 4 de defensa.
 
