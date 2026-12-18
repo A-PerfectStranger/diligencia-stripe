@@ -4,7 +4,7 @@
 
 ## Servicio, licencia y representación
 
-Los arts. 74–76 del [Código de Comercio, RO 497, suplemento, 29 de mayo de 2019](https://www.asambleanacional.gob.ec/es/system/files/ro_codigo_de_comercio.pdf) cubren el contrato de servicios electrónicos aunque una parte de la transacción la realice un tercero. Los arts. 238–240 permiten contratar electrónicamente y regulan el uso de sistemas automatizados y la atribución de mensajes. Para incluir condiciones generales, integrarlas completas en el mensaje y separar acuse y aceptación (arts. 243–246 y [[N03-Comercio]]).
+Los arts. 74–76 del [Código de Comercio, RO 497, suplemento, 29 de mayo de 2019](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYWNkMzY5YjMtYzIxNC00YWE2LWFlN2MtY2NmNzQ2ZjZlMjFmLnBkZiJ9) cubren el contrato de servicios electrónicos aunque una parte de la transacción la realice un tercero. Los arts. 238–240 permiten contratar electrónicamente y regulan el uso de sistemas automatizados y la atribución de mensajes. Para incluir condiciones generales, integrarlas completas en el mensaje y separar acuse y aceptación (arts. 243–246 y [[N03-Comercio]]).
 
 En [[P03-Alta]], cotejar identidad, nombramiento vigente y facultades con los datos registrales pertinentes (art. 22.d–e). Si actúa un mandatario mercantil voluntario, los arts. 50–51 exigen escritura pública e inscripción y permiten pedir copia auténtica del poder. Registrar la comprobación y su fecha. Ante discrepancias, suspender el alta para revisión jurídica, incluida la posible representación aparente del art. 52.
 

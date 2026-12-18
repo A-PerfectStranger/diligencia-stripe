@@ -1,40 +1,43 @@
 # D01 · Qué debe hacer primero Stripe EC
 
-**Cerrar la oferta comercial, el alta y los cobros reales.** El representante legal debe tramitar la habilitación ecuatoriana de la pasarela antes de ofrecerla. Mientras tanto, solo se permiten ensayos internos aislados con datos sintéticos.
+**GP 2 prioriza H01.** Mantener cerradas la oferta, el alta y la operación reales. Encargar al representante legal la calificación y autorización propia. En paralelo, preparar controles de datos y contrato con pruebas internas sintéticas.
 
-## Por qué en ese orden
+## Qué falla primero
 
-Valoramos el escenario de [[E01-Stripe]] **si se lanzara sin cerrar las incógnitas**. La matriz ordena el trabajo. No estima la probabilidad de infracción, las pérdidas ni el estado de los sistemas de Stripe.
+En [[E01-Stripe]] se parte de cero comercios y cero datos reales. Estimamos el **impacto** de un fallo (3 si compromete el servicio o una población, 2 si afecta una relación, 1 si se corrige internamente) y su **alcance** (3 si atraviesa todo el diseño, 2 si depende de una rama o configuración, 1 si es un suceso aislado). El producto ordena escenarios, sin pretender medir probabilidad. En empate atendemos primero el requisito previo a la primera actuación externa, luego el daño más difícil de revertir.
 
-- **Impacto (I)**. 3 si puede detener el servicio o exponer datos de muchos titulares de forma difícil de revertir, 2 si compromete una relación comercial y 1 si cabe corrección interna sin efecto externo.
-- **Exposición (E)**. 3 si el propio diseño activa la obligación desde la oferta, 2 si el daño requiere además una condición pendiente y 1 si requiere cambiar de modelo. Usamos I × E como guía ordinal. En empate priorizamos el hecho que ocurra primero.
-
-| Orden | I × E | Razón para EC-1 |
+| Escenario de fallo | Impacto × alcance | Primer momento y posibilidad de detección |
 |---|---|---|
-| H01 · Habilitación | 3 × 3 = **9** | Ofrecer la pasarela ya expone a la sociedad a suspensión y multa si falta el permiso. Alcanza a toda la línea local. |
-| H02 · Datos | 3 × 2 = **6** | El acceso extranjero está previsto. La reutilización autónoma por el receptor sigue por confirmar y podría afectar muchos pedidos. |
-| H03 · Alta | 2 × 2 = **4** | Una versión sustituida o una aceptación no atribuible comprometería el cobro de una tarifa frente a ese comercio. |
+| [[H01-Habilitacion]] · carecer de título | 3 × 3 = **9** | Afecta a la línea entera desde la oferta pública. Se detecta cotejando acto, catastro y configuración antes de publicar. |
+| [[H02-Transferencia]] · reutilización por otro responsable sin garantía | 3 × 2 = **6** | El primer acceso de esa rama puede crear copias irrecuperables. Solo contrato y trazas permiten descubrir el destino efectivo. Si todos los pedidos pasan por ella, sube a 9. |
+| [[H03-Aceptacion]] · plantilla común sin condiciones completas | 3 × 3 = **9** | Compromete todas las altas que usen esa versión. Se detecta reproduciendo el primer contrato. Un poder aislado vencido sería 2 × 1 = 2. |
+| [[N07-Ciberseguridad]] · fallo común de autenticación | 3 × 3 = **9** | Afectaría al uso de tarjetas. Simular vinculaciones y pagos antes del primer uso. Si ya hay incidente, contener de inmediato. |
+| [[N08-Pagos]] · falta del programa de prevención | 3 × 3 = **9** | El expediente de autorización puede quedar incompleto. Comprobar oficiales, certificado UAFE y calendario desde la constitución y el RUC. Es parte de A01. |
 
-El art. 113 del Código Orgánico Monetario y Financiero (COMF) alcanza la oferta aun antes de procesar la primera tarjeta. [[N08-Pagos]] explica por qué la calificación y autorización previa de los arts. 165–166 de la codificación monetaria alcanzan a la pasarela.
+El art. 113 del COMF alcanza a quien **ofrezca** el servicio. Podemos bloquear ahora la publicación y evitar una exposición que cerrar el primer cobro no impediría. El bloqueo no suspende obligaciones ya nacidas por el RUC. Si se recogen datos de representantes antes de anunciar la pasarela, aplicar A02 antes de recogerlos. Una indisponibilidad o filtración real desplaza la respuesta a incidentes al primer lugar, sin abrir el servicio.
 
-## Dos opciones antes de entrar
+## Dos formas de tratar H01
 
-| Criterio | A · Operar la pasarela propia | B · Licenciar solo software |
-|---|---|---|
-| Quién presta el servicio | Stripe EC contrata, aloja y transmite las solicitudes. | Un operador autorizado contrata, aloja y transmite bajo su control. Stripe EC se limita a suministrar código. |
-| Trabajo previo y coste | Preparar expediente, certificar el alcance técnico exigible y esperar la decisión del BCE. Mantiene el producto previsto. | Migrar infraestructura, credenciales, atención y contratos. Se pierde el control directo de la relación de pagos. |
-| Qué probar y qué queda abierto | Acto aplicable a la sociedad, tarjetas y canal web. Vigilar cambios de alcance. | Verificar permiso del operador y ausencia efectiva de oferta e intermediación por Stripe EC. Revisar la nueva calificación y los deberes de datos y software. |
+Ambas parten del bloqueo. La condición indispensable es identificar al operador y acreditar su habilitación. La comparación pondera la conveniencia para EC-1 **solo tras superar esa condición**. Escala de 1 (poco favorable) a 3 (muy favorable). Se da mayor peso a la relación directa que define el producto. Son estimaciones de diseño, sin ofertas económicas ni promesas sobre plazos.
 
-**Elegimos A.** Conserva la relación directa con el comercio que define EC-1. Solo consideraríamos B si cambia ese objetivo y se acredita la separación real de funciones. También habría que revisar el art. 5 de la Ley Fintech y las calificaciones aplicables al proveedor de infraestructura en [[N08-Pagos]]. Usar el permiso de un socio mientras Stripe EC sigue operando deja intacto el riesgo. Si el BCE deniega la solicitud, se mantiene el cierre y se reconsidera B con [[N06-Contratos]].
+| Criterio | Peso | A · Pasarela propia | B · Licencia y operación íntegra de un tercero |
+|---|---:|---|---|
+| Control del producto y del contrato | 40 % | 3 · Stripe EC aloja, enruta y contrata | 1 · El socio decide y contrata el pago |
+| Tiempo hasta oferta válida | 20 % | 1 · Depende del expediente PCI, visita y acto BCE | 2 · Potencial ventaja si el título del socio cubre el canal y completa la migración |
+| Coste directo de cumplimiento | 15 % | 1 · Gobierno, auditoría y operación propias | 2 · Integración, licencias y auditoría contractual sin operar |
+| Autonomía frente a terceros | 10 % | 2 · Depende del adquirente y red | 1 · Se añade la dependencia del operador y su continuidad |
+| Menor exposición residual de Stripe EC | 15 % | 1 · Responde como partícipe por infraestructura internacional que implemente | 2 · Responde por código, datos y contrato. Recalificar si conserva el control efectivo |
+
+**Resultado ponderado** · A = (120 + 20 + 15 + 20 + 15) / 100 = **1,90**. B = (40 + 40 + 30 + 10 + 30) / 100 = **1,50**. Elegimos A. Si se desplazan 20 puntos de control a plazo, A baja a 1,50 y B sube a 1,70. B solo es defendible si se acepta cambiar el producto y se confirma el alcance del art. 5 de la Ley Fintech y de los arts. 433 y 436 COMF.
+
+El art. 12 de BCE-GG-024-2024 da un término máximo de diez días para subsanar observaciones. No fija con ello la duración total. Pedir cronograma de certificación, visita y respuesta para A, y propuesta documentada de migración, salida y pruebas del socio para B. Una alianza temporal solo sirve si se verifica como B en contratos, claves, publicidad y trazas. El partícipe que implemente la infraestructura internacional conserva la responsabilidad de la disposición general décimo cuarta. Asumir adquirencia no financiera abre otra autorización (art. 166.8), con mayores requisitos de capital en [[N08-Pagos]]. No es un atajo.
 
 ## Decisión de apertura
 
-Gerencia exige las tres verificaciones antes del lanzamiento. H02 y H03 se trabajan en paralelo desde ahora. [[C01-Caso]] añade dos pruebas a las documentales para detectar avisos de acreditación prematuros y reenvíos que amplían la divulgación de datos.
+Gerencia debe conservar un acta con tres resultados conformes. Ante denegación o evidencia incompleta se mantiene el cierre. [[C01-Caso]] añade pruebas de mensajes, permisos y avisos. [[Responsables]] identifica ejecutores y revisores.
 
 1. [[H01-Habilitacion]] → [[A01-Acceso]] → [[V01-Permiso]]
 2. [[H02-Transferencia]] → [[A02-Destinos]] → [[V02-Trazas]]
 3. [[H03-Aceptacion]] → [[A03-Versiones]] → [[V03-Prueba]]
 
-**Cuándo reordenar.** Si ya hubiera datos reales expuestos, contener el acceso sería inmediato aunque la oferta siguiera cerrada. Si el defecto contractual afectara a toda la plantilla, H03 subiría a impacto 3 y se revisarían todas las altas afectadas.
-
-[[README]] · [[Fuentes]]
+[[README]] · [[Fuentes]] · [[Guion]]

@@ -12,8 +12,9 @@ INICIALES = "Integrantes de GP 2 · E. E. A. C., D. E. B. G., R. D. C. T., E. D.
 
 
 def archivos():
-    for nombre in ("README.md", "Fuentes.md", "Uso-de-IA.md", "Mapa-de-debida-diligencia.canvas",
-                   ".obsidian/app.json", ".obsidian/templates.json"):
+    for nombre in ("README.md", "Fuentes.md", "Uso-de-IA.md", "Informe-de-cumplimiento.md", "Mapa-de-debida-diligencia.canvas",
+                   ".obsidian/app.json", ".obsidian/templates.json",
+                   ".obsidian/appearance.json", ".obsidian/snippets/lectura.css"):
         yield RAIZ / nombre
     for directorio in ("empresa", "normativa", "hallazgos", "acciones", "evidencias",
                        "evidencias-ia", "exposicion", "plantillas", "herramientas"):
@@ -49,7 +50,7 @@ def crear(salida, integrantes):
                     raise ValueError("No se localizó la lista pública de iniciales en el README")
                 personas = "\n".join("- " + n for n in lista).encode()
                 datos = datos.replace(INICIALES.encode(), personas)
-            entrada = ZipInfo(CARPETA + "/" + ruta.relative_to(RAIZ).as_posix(), (2026, 12, 17, 0, 0, 0))
+            entrada = ZipInfo(CARPETA + "/" + ruta.relative_to(RAIZ).as_posix(), (2026, 12, 18, 0, 0, 0))
             entrada.external_attr = 0o100644 << 16
             z.writestr(entrada, datos, compress_type=ZIP_DEFLATED, compresslevel=9)
     with ZipFile(memoria) as z:

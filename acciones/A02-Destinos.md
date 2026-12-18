@@ -10,8 +10,10 @@
 
 Ver [[N02-Datos]], LOPDP, arts. 12, 33–36 y 55–60, y Resolución SPDP-SPD-2026-0004-R, arts. 20–25. Jurídico documenta cómo cumplir el art. 59 de la ley y el régimen de reporte aplicable. Resolver dudas sobre el trámite previo con la SPDP antes de habilitar.
 
+Si la destinataria es Stripe, LLC y se alega comunicación interna, adjuntar vínculo societario, fines y aviso según el art. 13 de la resolución de interés legítimo. Si se invocan normas corporativas vinculantes en lugar de las cláusulas, Jurídico registra resolución SPDP, cobertura, vigencia y cambios. El responsable de privacidad traduce la decisión a un permiso con vencimiento y revisión independiente del DPD.
+
 ## Aplicar el límite
 
 Ingeniería parte de la denegación por defecto y permite únicamente los campos y destinos aprobados. Volver a evaluar cada reintento del aviso al comercio según [[C01-Caso]]. Impedir que se registren datos de tarjeta en diagnósticos. Seguridad revisa los accesos desde cada país y repite [[V02-Trazas]] ante cualquier cambio de receptor, finalidad o configuración.
 
-[[D01-Prioridad]] · [[README]] · [[Fuentes]]
+[[D01-Prioridad]] · [[Responsables]] · [[README]] · [[Fuentes]]

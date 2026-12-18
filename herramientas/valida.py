@@ -1,4 +1,5 @@
 """Auditoría local de los formatos usados en esta bóveda. No consulta sitios web."""
+import hashlib
 import itertools
 import json
 import re
@@ -8,7 +9,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 sys.dont_write_bytecode = True
-from mapa import MAPA, RAIZ, RUTAS
+from mapa import MAPA, RAIZ, RUTAS, generar
 
 
 def exigir(valor, mensaje):
@@ -69,7 +70,13 @@ def canvas():
             ruta = n["file"]
             exigir(ruta in NOTAS, f"falta la nota {ruta}")
             fichas[n["id"]] = n
-    exigir(len({n["file"] for n in fichas.values()}) == len(fichas), "tarjeta repetida")
+    # La decisión, el caso y los hallazgos secundarios son referencias al mismo archivo.
+    esperado = generar()
+    exigir({n['id']: n.get('file') for n in nodos} ==
+           {n['id']: n.get('file') for n in esperado['nodes']}, 'tarjetas distintas del diseño')
+    exigir({(e['fromNode'], e['toNode'], e['label']) for e in flechas} ==
+           {(e['fromNode'], e['toNode'], e['label']) for e in esperado['edges']},
+           'relación distinta del diseño')
     for conjunto in (grupos, fichas.values()):
         for a, b in itertools.combinations(conjunto, 2):
             exigir(not toca(caja(a), caja(b)), f"solapamiento de {a['id']} y {b['id']}")
@@ -91,7 +98,8 @@ def canvas():
         ancho = 8 * len(etiqueta) + 36
         opciones = {("right","left"): y == v and u-x >= ancho,
                     ("left","right"): y == v and x-u >= ancho,
-                    ("bottom","top"): x == u and v-y >= 128}
+                    ("bottom","top"): x == u and v-y >= 280,
+                    ("top","bottom"): x == u and y-v >= 280}
         exigir(opciones.get((e["fromSide"], e["toSide"])), f"espacio insuficiente en {etiqueta}")
         caja_linea = (min(x,u)-1, min(y,v)-1, max(x,u)+1, max(y,v)+1)
         caja_texto = ((x+u-ancho)/2, (y+v)/2-16, (x+u+ancho)/2, (y+v)/2+16)
@@ -105,7 +113,14 @@ def canvas():
     for ruta in RUTAS:
         for p, q in zip(ruta, ruta[1:]):
             exigir(q+".md" in arcos[p+".md"], f"falta {p} → {q}")
-    visibles = alcance("README.md", arcos)
+    # Solo las cadenas P → V son obligatoriamente salientes. El caso aporta
+    # una prueba y el alta aporta datos, por lo que sus flechas son entrantes.
+    vecinos = defaultdict(set)
+    for origen, destinos in arcos.items():
+        for destino in destinos:
+            vecinos[origen].add(destino)
+            vecinos[destino].add(origen)
+    visibles = alcance("README.md", vecinos)
     exigir(visibles == {n["file"] for n in fichas.values()}, "hay tarjetas inaccesibles desde README")
     exigir({r for r in NOTAS if r.startswith("normativa/")} <= visibles, "faltan notas normativas")
     print(f"Canvas · {len(grupos)} grupos, {len(fichas)} tarjetas, {len(flechas)} flechas, 3 rutas íntegras")
@@ -144,8 +159,24 @@ def destino(origen, enlace, wiki):
 
 def validar():
     for nombre in ["README.md", "Fuentes.md", "Uso-de-IA.md", "exposicion/Guion.md",
+                   "Informe-de-cumplimiento.md", "acciones/Responsables.md",
+                   "evidencias-ia/IA03-Astra.md", "evidencias-ia/IA04-Neon.md",
                    "exposicion/Difusion.md", "evidencias-ia/IA01-Fuente.md", "evidencias-ia/IA02-Decision.md"]:
         exigir(nombre in NOTAS, f"falta {nombre}")
+    exigir("lectura" in leer_json(".obsidian/appearance.json")["enabledCssSnippets"]
+           and (RAIZ / ".obsidian/snippets/lectura.css").is_file(), "falta estilo del mapa")
+    copias = {
+        "Codificacion-BCE.pdf": "10b62fe31d2abbb90a3cc25eda0da4925f26ac8e6256641f79311b9cb4c5cf0f",
+        "COMF-Libro-I.pdf": "63910ef0ca68dee09f89737f8aa828a0fd29334243ffc8421dd10c3ad78e326d",
+        "Catastro-BCE.pdf": "200cf6895569074e36e02ab66cd2fde657359f2281751320c48c7ebafcb4b236",
+        "FTC-Queja.pdf": "7e1caeed3ffe76a2b27055aee6a276084b24b5af12cc17f8ea1e2b87514aa2f7",
+        "FTC-Orden.pdf": "4ccb539ac60bbca73c8a039d6ec5248ac139f35d9839fe12e53fe9ff51c84013",
+    }
+    for nombre, huella in copias.items():
+        copia = RAIZ / "exposicion" / nombre
+        exigir(hashlib.sha256(copia.read_bytes()).hexdigest() == huella,
+               f"verificar edición y paginación de {nombre}")
+    print(f"Adjuntos · {len(copias)} copias oficiales verificadas por SHA-256")
     for ruta in (RAIZ / ".obsidian").glob("*.json"):
         leer_json(ruta)
     grafo = {MAPA: canvas()}
@@ -161,7 +192,19 @@ def validar():
                     internos += 1
                     grafo[nombre].add(archivo)
     exigir(MAPA in grafo["README.md"], "README no enlaza el Canvas")
-    perdidos = set(NOTAS) - alcance("README.md", grafo)
+    for ruta in RUTAS:
+        for origen, siguiente in zip(ruta, ruta[1:]):
+            exigir(siguiente+".md" in grafo[origen+".md"], f"salto sin enlace: {origen} → {siguiente}")
+    # Exigir que incluso sin Canvas se puedan seguir todas las notas.
+    perdidos = set(NOTAS) - alcance("README.md", {k: v for k, v in grafo.items() if k != MAPA})
+    social = r"https://x[.]com/[^/ )]+/status/\d+"
+    urls = re.findall(social, NOTAS["README.md"])
+    exigir(len(urls) == 1 and urls == re.findall(social, NOTAS["exposicion/Difusion.md"]),
+           "comprobar la publicación en README y Difusión")
+    fuentes = set(re.findall(r"\]\((https?://[^)#\s]+)", NOTAS["Fuentes.md"]))
+    for nombre, nota in NOTAS.items():
+        citadas = set(re.findall(r"\]\((https?://[^)#\s]+)", texto_visible(nota)))
+        exigir(citadas <= fuentes | set(urls), f"faltan referencias en Fuentes para {nombre}")
     exigir(not perdidos, f"notas inaccesibles desde README: {sorted(perdidos)}")
     print(f"Markdown · {len(NOTAS)} notas, {internos} enlaces internos válidos, sin notas aisladas")
 

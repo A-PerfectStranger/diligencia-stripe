@@ -6,7 +6,7 @@
 
 - **Diseño.** En [[P01-Pasarela]] Stripe EC contrata con el comercio y transmite la solicitud de autorización de la tarjeta. El adquirente afilia al comercio y le liquida directamente. Falta corroborarlo con contratos, diagrama y conciliación.
 - **Obligación.** En [[N08-Pagos]], los arts. 90.25, 165, 166.2 y 180 de la codificación JPRM-2025-006-M vinculan la intermediación tecnológica con la calificación y autorización expresa previa del BCE. La custodia de fondos no figura entre los elementos de la pasarela.
-- **Riesgo.** Si Comercial publica el servicio creyendo suficiente el permiso del adquirente, la sociedad se expone a suspensión inmediata y multa actualizable por el art. 113 del COMF. El cierre afectaría a todos los comercios integrados. Esa consecuencia justifica impacto 3 y la exposición desde la oferta justifica exposición 3 en [[D01-Prioridad]].
+- **Riesgo.** Si Comercial publica el servicio creyendo suficiente el permiso del adquirente, la sociedad se expone a suspensión inmediata y multa actualizable por el art. 113 del COMF. El cierre afectaría a todos los comercios integrados. Esa consecuencia justifica impacto 3 y la cobertura de todo el diseño justifica alcance 3 en [[D01-Prioridad]].
 
 ## Qué cambiaría el análisis
 

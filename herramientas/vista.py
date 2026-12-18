@@ -53,7 +53,7 @@ text {font-size:16px;font-weight:600}
         x, y = punto(nodos[e["fromNode"]], e["fromSide"])
         a, b = punto(nodos[e["toNode"]], e["toSide"])
         c, t = e["color"], escape(e["label"])
-        angulo = 90 if y != b else 0 if x < a else 180
+        angulo = 90 if y < b else -90 if y > b else 0 if x < a else 180
         yield f'<path d="M{x} {y}L{a} {b}" stroke="{c}" stroke-width="3"/>'
         yield f'<path d="M-13 -7L0 0L-13 7Z" transform="translate({a} {b}) rotate({angulo})" fill="{c}"/>'
         yield f'<text text-anchor="middle" x="{(x+a)/2}" y="{(y+b)/2+6}" fill="#1d2129" stroke="#fafafa" stroke-width="8" paint-order="stroke">{t}</text>'

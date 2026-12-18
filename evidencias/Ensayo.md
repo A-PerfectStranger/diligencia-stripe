@@ -1,6 +1,6 @@
 # Ensayo · Dos autorizaciones distintas
 
-**¿Qué se comprueba antes de ofrecer y qué se comprueba antes de anunciar un abono?** Este ensayo local reproduce dos decisiones del grupo. Usa valores inventados expresamente para la prueba. No consulta al BCE ni se conecta a Stripe.
+**¿Qué se comprueba antes de ofrecer y qué se comprueba antes de anunciar un abono?** Este ensayo local reproduce dos reglas propuestas. Usa valores inventados expresamente para la prueba. No consulta al BCE ni se conecta a Stripe.
 
 Desde la carpeta de la bóveda, con Python 3.9 o posterior, ejecutar `python3 herramientas/ensayo.py`. El archivo también puede leerse en un editor. Cada prueba cambia un dato y compara el resultado con el esperado. Un fallo imprime el nombre del caso y ambos resultados.
 
@@ -16,6 +16,12 @@ Desde la carpeta de la bóveda, con Python 3.9 o posterior, ejecutar `python3 he
 | Cambia referencia, importe neto, moneda o comercio | REVISAR | El abono debe corresponder al mismo pedido |
 | Aparece un abono sin autorización conocida | REVISAR | Conciliar antes de afirmar el resultado |
 
-**Alcance.** Los dieciséis casos comprueban reglas didácticas. Se simula un solo pago completo sin comisiones, por lo que el abono esperado es de 4.000 centavos de USD. Si se pactaran comisiones, habría que calcular el neto y conciliarlo con el adquirente. La ficha presupone una lectura correcta del acto. En la operación habría que autenticarlo, comprobar los registros de publicación, alta y pago, contrastar el abono con el adquirente y probar los canales de comunicación. Las pruebas locales no certifican que esas tareas se hayan ejecutado.
+**Alcance.** Los dieciséis casos de `ensayo.py` comprueban reglas didácticas. Se simula un solo pago completo sin comisiones, por lo que el abono esperado es de 4.000 centavos de USD. Si se pactaran comisiones, habría que calcular el neto y conciliarlo con el adquirente. La ficha presupone una lectura correcta del acto. En la operación habría que autenticarlo, comprobar los registros de publicación, alta y pago, contrastar el abono con el adquirente y probar los canales de comunicación. Las pruebas locales no certifican que esas tareas se hayan ejecutado.
 
 [[README]] · [[A01-Acceso]] · [[Guion]]
+
+## Dos controles adicionales
+
+Ejecutar `python3 herramientas/controles.py`. Usa un receptor HTTP de prueba en el propio equipo (127.0.0.1, puerto efímero) y archivos temporales. Los cuatro casos de [[V02-Trazas]] confirman primero un envío permitido y después contrastan el contenido realmente recibido con el esperado. Se rechazan ruta incorrecta, garantía vencida o ausente, diagnóstico opcional excluido y reintento con permiso reducido. Se comprueba además el reenvío del conjunto reducido.
+
+Los tres casos de [[V03-Prueba]] recuperan la tarifa A tras publicar B, alteran un byte y sustituyen mensaje y huella a la vez. La última prueba muestra que el cotejo local acepta el par alterado y el testigo separado detecta la diferencia. El testigo reside en la memoria de la prueba. No acredita custodia independiente, sello, firma, identidad, infraestructura WORM ni configuración de red de Stripe. Los protocolos de las notas V siguen pendientes de evidencia empresarial.
