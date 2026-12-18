@@ -1,16 +1,16 @@
 # {{title}}
 
-Ficha de trabajo para un nuevo supuesto de [[E01-Stripe]]. Fecha de análisis {{date}}. Usar [[H01-Habilitacion]] como ejemplo.
+Analizamos esta variante de [[E01-Stripe]] el {{date}}. Usamos [[H01-Habilitacion]] como ejemplo.
 
 ## Del hecho al riesgo
 
-- **Proceso.** ¿Qué operación cambia, quién interviene y qué datos o fondos circulan? Enlazar la nota del proceso.
-- **Sustento.** Identificar institución, norma, artículo, versión y enlace oficial. Enlazar la nota normativa y actualizar [[Fuentes]].
-- **Aplicabilidad.** ¿Qué se conoce, qué se infiere y qué dato falta? ¿Qué condición cambiaría la conclusión?
-- **Riesgo.** Formular causa, evento, perjudicado y consecuencia. Valorar con el método de [[D01-Prioridad]] y explicar las estimaciones.
+- **Proceso.** ¿Qué operación cambia, quién interviene y qué datos o fondos circulan? Enlazamos la nota del proceso.
+- **Sustento.** ¿Qué institución, norma, artículo y versión respaldan nuestra conclusión? Citamos la fuente oficial, enlazamos la nota normativa y actualizamos [[Fuentes]].
+- **Aplicabilidad.** ¿Qué sabemos, qué inferimos y qué debemos confirmar? ¿Qué condición cambiaría nuestra conclusión?
+- **Riesgo.** Identificamos la causa, el evento, las personas afectadas y la consecuencia. Explicamos nuestra valoración según [[D01-Prioridad]].
 
-## Respuesta
+## Nuestra respuesta
 
-Comparar dos medidas por riesgo residual, cobertura y plazo. Enlazar la acción elegida, su responsable y la prueba a solicitar según [[Modelo-Verificacion]]. Añadir las tarjetas y etiquetar sus conexiones en [[Mapa-de-debida-diligencia.canvas]].
+Comparamos dos medidas por cobertura, plazo y riesgo residual. Enlazamos la acción elegida, su responsable y la prueba que solicitaríamos según [[Modelo-Verificacion]]. Añadimos las tarjetas y etiquetamos las conexiones en [[Mapa-de-debida-diligencia.canvas]].
 
-Volver a [[README]].
+[[README]]

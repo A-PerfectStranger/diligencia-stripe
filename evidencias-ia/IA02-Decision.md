@@ -1,6 +1,6 @@
 # IA02 · Qué cambia la decisión de lanzamiento
 
-**Objetivo.** Elegir una primera acción y comprobar si el caso comparable aporta una prueba que pueda cambiar la decisión de apertura de la pasarela.
+**Objetivo.** Queríamos elegir una primera acción y comprobar si el caso comparable aporta una prueba que pueda cambiar la decisión de apertura de la pasarela.
 
 **Herramienta, modelo y fecha.** Codex, basado en GPT-6 según la identificación de la sesión de origen, 17 de diciembre de 2026 (UTC). La interfaz de delegación mostró el nombre del agente `riesgo` sin una selección explícita de modelo. Heredó el modelo de Codex. No se usó una API configurada por el grupo ni se ajustaron parámetros de generación.
 
@@ -66,12 +66,12 @@ Continúa tras la interrupción. Ya están C01, D01, H01, A01, V01. Completa aho
 **Prueba decisiva.** Contrastar titular, servicio, medio y canal del acto con el catastro y la configuración. Ensayar que una solicitud pendiente, un permiso ajeno o un servicio distinto bloqueen la apertura. Las tres rutas siguen sin verificar porque faltan evidencias internas.
 ```
 
-Se omiten las consultas de terminal y los avisos de progreso sobre archivos pendientes entre la reanudación y el cierre. Los mensajes anteriores reproducen los avances seleccionados y el cierre. Las notas incorporan las revisiones posteriores.
+Omitimos las consultas de terminal y los avisos de progreso sobre archivos pendientes entre la reanudación y el cierre. Los mensajes anteriores reproducen los avances seleccionados y el cierre. Las notas incorporan las revisiones posteriores.
 
 ## Contraste y decisión documentada
 
-- **Caso.** En el [catastro del BCE, fila 27](https://www.bce.fin.ec/wp-content/uploads/BCE/sistemas_auxiliares/Catastro-PSAP-SEDPE-autorizadas.pdf) se confirmaron dos permisos distintos de la misma empresa. Eso ilustra la verificación documental, pero no prueba un conflicto. Se conserva en [[V01-Permiso]]. Para [[C01-Caso]] se comprobaron la [queja de la FTC, párrs. 10–15 y 24–27](https://www.ftc.gov/system/files/documents/cases/1623102_c-4651_paypal_venmo_complaint_final.pdf) y la [orden C-4651, I–III](https://www.ftc.gov/system/files/documents/cases/1623102-c4651_paypal_venmo_decision_and_order_final_5-24-18.pdf). La orden trata de disponibilidad y de divulgación de datos. Se descartó la sugerencia de buscar un caso de cookies.
-- **Prioridad.** La revisión de [[D01-Prioridad]] sustituye el cálculo inicial por 9, 6 y 9. Se reconoce la exposición sistémica de una plantilla común defectuosa. GP 2 confirmó «priorizar H01» en la revisión posterior, recogida en [[IA04-Neon]]. El criterio determinante es que la oferta ya puede generar exposición (art. 113 del COMF, [[IA01-Fuente]]). La licencia de código solo soluciona la intermediación propia si cambia la operación efectiva. Por eso se conserva la vía de autorización propia para EC-1.
+- **Caso.** En el [catastro del BCE, fila 27](https://www.bce.fin.ec/wp-content/uploads/BCE/sistemas_auxiliares/Catastro-PSAP-SEDPE-autorizadas.pdf) identificamos dos permisos distintos de la misma empresa. Eso ilustra la verificación documental, pero no prueba un conflicto. Lo mantenemos en [[V01-Permiso]]. Para [[C01-Caso]] consultamos la [queja de la FTC, párrs. 10–15 y 24–27](https://www.ftc.gov/system/files/documents/cases/1623102_c-4651_paypal_venmo_complaint_final.pdf) y la [orden C-4651, I–III](https://www.ftc.gov/system/files/documents/cases/1623102-c4651_paypal_venmo_decision_and_order_final_5-24-18.pdf). La orden trata de disponibilidad y de divulgación de datos. Descartamos la sugerencia de buscar un caso de cookies.
+- **Prioridad.** En [[D01-Prioridad]] recalculamos los riesgos en 9, 6 y 9. Una plantilla común defectuosa puede afectar a toda la cartera. Confirmamos la decisión de «priorizar H01» en la revisión posterior, recogida en [[IA04-Neon]]. El criterio determinante es que la oferta ya puede generar exposición (art. 113 del COMF, [[IA01-Fuente]]). La licencia de código solo soluciona la intermediación propia si cambia la operación efectiva. Por eso mantenemos la vía de autorización propia para EC-1.
 - **Prueba.** En [[Ensayo]], una ficha ajena bloquea la revisión y una autorización bancaria sin abono devuelve «PENDIENTE DE LIQUIDACIÓN». El ensayo mostró el resultado esperado en ambos casos. Para aceptar una implantación real todavía habría que contrastar interfaz y avisos en [[V01-Permiso]] y examinar los reintentos en [[V02-Trazas]].
 
 [[Uso-de-IA]] · [[README]]

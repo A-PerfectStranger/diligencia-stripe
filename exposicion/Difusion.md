@@ -1,10 +1,10 @@
 # Una pasarela que nunca recibe el dinero
 
-**Material para difusión de GP 2.** La pieza expone [[H01-Habilitacion]]. La sociedad y el flujo de [[P01-Pasarela]] son hipotéticos. Los artículos citados pueden comprobarse en fuentes públicas.
+**En nuestra publicación presentamos el riesgo de ofrecer una pasarela sin acreditar su autorización.** Desarrollamos el análisis en [[H01-Habilitacion]]. La sociedad y el flujo de [[P01-Pasarela]] son hipotéticos. Los artículos citados pueden comprobarse en fuentes públicas.
 
 [Publicación de GP 2 en X](https://x.com/43s1r1000/status/2133761914152878442) · [[Pasarela.pdf|Versión revisada con enlaces a las normas]]
 
-La publicación muestra la primera versión del gráfico, con el supuesto, el hecho normativo y la recomendación separados. La edición académica adjunta explicita el carácter hipotético y el alcance de la lista de países de Stripe. El texto siguiente sirve de apoyo y no transcribe el mensaje publicado.
+En X compartimos la primera versión del gráfico. Aquí incluimos una versión revisada que precisa el carácter hipotético del caso y el alcance de la lista de países de Stripe. Preparamos el texto siguiente como apoyo para explicar la imagen.
 
 ![[Pasarela.png|540]]
 
@@ -14,11 +14,10 @@ La publicación muestra la primera versión del gráfico, con el supuesto, el he
 
 **Hecho documentado.** La pasarela figura entre los servicios que requieren autorización previa del Banco Central del Ecuador. La sanción por falta de autorización alcanza a la persona jurídica que lo ofrezca u opere. Véanse la [Codificación JPRM-2025-006-M, arts. 90.25, 166.2 y 180](https://www.bce.fin.ec/wp-content/uploads/JPRM/resoluciones/CODIFICACION-JPRM-2025-006-M.pdf) y el [Código Orgánico Monetario y Financiero, libro I, art. 113](https://www.bce.fin.ec/wp-content/uploads/BCE/normativa/Codigo-Organico-Monetario-Financiero-Libro-1.pdf).
 
-**Recomendación de GP 2.** En un proyecto hipotético de Stripe para comercios locales, comprobaríamos titular, servicio, medio y canal antes de ofrecerlo. Si el permiso corresponde a otra empresa, mantendríamos el lanzamiento bloqueado. Es un ejercicio académico sobre el diseño de un servicio.
+**Nuestra recomendación.** En un proyecto hipotético de Stripe para comercios locales, comprobaríamos titular, servicio, medio y canal antes de ofrecerlo. Si el permiso corresponde a otra empresa, mantendríamos el lanzamiento bloqueado. Es un ejercicio académico sobre el diseño de un servicio.
 
 ## Publicación y distribución
 
-El enlace permanente figura en [[README]]. Se pudo contrastar el contenido mediante la vista incrustada de X. La página directa puede exigir inicio de sesión. Verificar el acceso de otro grupo al recurso compartido en Teams. No compartir claves, transacciones ni documentos internos reales.
-
+Enlazamos la publicación desde [[README]] y comprobamos el contenido mediante la vista incrustada de X. La página directa puede exigir inicio de sesión. Al compartir el expediente en Teams, comprobaremos que otro grupo tenga acceso. Excluimos claves, transacciones y documentos internos reales.
 
 [[N08-Pagos]] · [[V01-Permiso]] · [[Guion]] · [[Fuentes]]

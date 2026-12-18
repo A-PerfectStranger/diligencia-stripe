@@ -3,16 +3,17 @@ from pathlib import Path
 from io import BytesIO
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from argparse import ArgumentParser
+import re
 import sys
 import subprocess
 
 RAIZ = Path(__file__).resolve().parents[1]
 CARPETA = "GP2_Stripe_Ecuador"
-INICIALES = "Integrantes de GP 2 · E. E. A. C., D. E. B. G., R. D. C. T., E. D. G. R., C. O. P. L. y M. S. T. L."
+NOTA = "Notas de análisis.md"
 
 
 def archivos():
-    for nombre in ("README.md", "Fuentes.md", "Uso-de-IA.md", "Informe-de-cumplimiento.md", "Mapa-de-debida-diligencia.canvas",
+    for nombre in ("README.md", NOTA, "Fuentes.md", "Uso-de-IA.md", "Informe-de-cumplimiento.md", "Mapa-de-debida-diligencia.canvas",
                    ".obsidian/app.json", ".obsidian/templates.json",
                    ".obsidian/appearance.json", ".obsidian/snippets/lectura.css"):
         yield RAIZ / nombre
@@ -46,10 +47,13 @@ def crear(salida, integrantes):
                 raise ValueError(str(ruta))
             datos = ruta.read_bytes()
             if integrantes and ruta.name == "README.md":
-                if datos.count(INICIALES.encode()) != 1:
-                    raise ValueError("No se localizó la lista pública de iniciales en el README")
-                personas = "\n".join("- " + n for n in lista).encode()
-                datos = datos.replace(INICIALES.encode(), personas)
+                # El README ya contiene el equipo. La lista opcional solo cambia la copia.
+                patron = r"(?m)(^### Integrantes de GP 2\n\n)(?:- [^\n]+\n){6}(?=\n)"
+                personas = "".join("- " + n + "\n" for n in lista)
+                texto, cambios = re.subn(patron, lambda m: m.group(1) + personas, datos.decode())
+                if cambios != 1:
+                    raise ValueError("No se localizó una lista única de seis integrantes")
+                datos = texto.encode()
             entrada = ZipInfo(CARPETA + "/" + ruta.relative_to(RAIZ).as_posix(), (2026, 12, 18, 0, 0, 0))
             entrada.external_attr = 0o100644 << 16
             z.writestr(entrada, datos, compress_type=ZIP_DEFLATED, compresslevel=9)

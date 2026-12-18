@@ -1,6 +1,6 @@
 # P03 · Alta digital del comercio
 
-**Antes de habilitar al comercio habría que reconstruir quién aceptó qué versión y con qué facultades.** El contrato entre empresas y el pago del comprador son actos distintos.
+**Antes de habilitar al comercio, comprobaríamos quién aceptó qué versión y con qué facultades.** El contrato entre empresas y el pago del comprador son actos distintos.
 
 ## Referencias públicas
 
@@ -17,7 +17,7 @@ La [declaración E-SIGN de Stripe · apartados 1, 3 y 4](https://stripe.com/lega
 
 ## Activos y puntos por confirmar
 
-Pedir a Producto la interfaz de alta, el historial de versiones, los permisos del panel y la política de conservación. Revisar con Desarrollo los derechos sobre el código de la página, el conector al adquirente, las bibliotecas y la documentación entregada al comercio. Deben identificarse titular, versión y licencia de cada componente. Ninguno de estos registros internos se ha aportado.
+Pediríamos a Producto la interfaz de alta, el historial de versiones, los permisos del panel y la política de conservación. Revisaríamos con Desarrollo los derechos sobre el código de la página, el conector al adquirente, las bibliotecas y la documentación entregada al comercio. Deben identificarse titular, versión y licencia de cada componente. Aún no disponemos de esos registros internos.
 
 **Seguir el hallazgo** · [[N03-Comercio]] → [[H03-Aceptacion]] → [[A03-Versiones]] → [[V03-Prueba]]
 

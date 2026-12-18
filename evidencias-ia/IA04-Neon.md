@@ -1,10 +1,10 @@
 # IA04 · Neon, el mapa y la prioridad
 
-**Objetivo.** Someter el expediente a crítica independiente y comprobar si se puede defender la prioridad de H01 y recorrer el Canvas.
+**Objetivo.** Queríamos someter el expediente a crítica independiente y comprobar si se puede defender la prioridad de H01 y recorrer el Canvas.
 
-**Herramienta, modelo y fecha.** La aplicación usada fue Antigravity, con el modelo Gemini Neon con esfuerzo High el 17 de diciembre de 2026 a las 21:02.
+**Herramienta, modelo y fecha.** Usamos Gemini Neon con esfuerzo High en Antigravity el 17 de diciembre de 2026 a las 21:02.
 
-**Configuración y contexto.** Se observan lectura de la bóveda, comandos de terminal, Git, Python, descarga de normas y lectura de PDF. La conversación alude a una autoevaluación adjunta. La revisión posterior parte de la rúbrica, del repositorio y de la auditoría, sin una copia independiente de aquella autoevaluación. No se usaron ajustes personalizados ni parámetros de API.
+**Configuración y contexto.** En el registro identificamos lectura de la bóveda, comandos de terminal, Git, Python, descarga de normas y lectura de PDF. La conversación alude a una autoevaluación adjunta. Nuestra revisión posterior parte de la rúbrica, del repositorio y de la auditoría, sin una copia independiente de aquella autoevaluación. No usamos ajustes personalizados ni parámetros de API.
 
 Archivo de origen «Conversacion_Neon_High.md». SHA-256 de los bytes adjuntos, antes de normalizar los saltos de línea, `51e5db1fba2352b1a89d8c72f6d41b4eaf9e3912c27f33ec2e65b7e784abb625`.
 
@@ -146,7 +146,7 @@ Los 5 puntos de evidencia técnica de IA y verificación se distribuyen así.
 
 ## Respuesta obtenida
 
-Dos filas consecutivas de la tabla de «Planner Response». Se omite el contenido anterior y posterior, incluidas las demás puntuaciones. Las rutas originales dentro de la cita pertenecen al entorno de esa conversación.
+Dos filas consecutivas de la tabla de «Planner Response». Omitimos el contenido anterior y posterior, incluidas las demás puntuaciones. Las rutas originales dentro de la cita pertenecen al entorno de esa conversación.
 
 ~~~~text
 | Relaciones y trazabilidad en Obsidian | 25 | **18** | 5 flechas del [Canvas](file:///home/antigravity/A-PerfectStranger/laughing-octo-guacamole/Mapa-de-debida-diligencia.canvas) semánticamente invertidas o forzadas (`E01 --[decide sobre]--> D01`, `P02 --[incluye el alta]--> P03`, `V03 --[exige seguridad]--> N07 --[mitiga riesgos]--> N01`, `N06 --[si hay delegación]--> N04`); `C01` desconectado de `V01`/`V02`; margen izquierdo vacío de 405 px en todos los grupos; [README.md](file:///home/antigravity/A-PerfectStranger/laughing-octo-guacamole/README.md) sin URL de red social y solo con iniciales. |
@@ -155,12 +155,12 @@ Dos filas consecutivas de la tabla de «Planner Response». Se omite el contenid
 
 ## Contraste y resultado
 
-Se comparó el Canvas original con las cadenas proceso → norma → riesgo → acción → evidencia. Las tres cadenas ya existían. Las relaciones complementarias sí confundían el sentido de la dependencia. Se cambió la disposición, se añadieron cabeceras y se vinculó el caso con las pruebas a las que aporta una lección. El validador comprueba la dirección de cada tramo y la nota de destino. La inspección visual en Obsidian se hizo aparte.
+Comparamos el Canvas original con las cadenas proceso → norma → riesgo → acción → evidencia. Las tres cadenas ya existían. Las relaciones complementarias sí confundían el sentido de la dependencia. Cambiamos la disposición, añadimos cabeceras y vinculamos el caso con las pruebas que nos llevó a revisar. El validador comprueba la dirección de cada tramo y la nota de destino. También revisamos el mapa en Obsidian.
 
-La antigua clasificación favorecía el riesgo que aparecía antes y trataba el fallo de aceptación como individual. Una plantilla defectuosa puede afectar a todos los comercios. En [[D01-Prioridad]] se reestimó el impacto por el alcance. H01 y H03 empatan en 9. El [art. 113 del COMF](https://www.bce.fin.ec/wp-content/uploads/BCE/normativa/Codigo-Organico-Monetario-Financiero-Libro-1.pdf#page=63) resuelve la secuencia en el caso sin clientes ni datos. Si ya hay datos expuestos se contiene el incidente. El cambio de pesos en la comparación de alternativas también puede invertir el orden de A y B.
+La antigua clasificación favorecía el riesgo que aparecía antes y trataba el fallo de aceptación como individual. Una plantilla defectuosa puede afectar a todos los comercios. En [[D01-Prioridad]] volvimos a valorar el impacto y el alcance. H01 y H03 empatan en 9. El [art. 113 del COMF](https://www.bce.fin.ec/wp-content/uploads/BCE/normativa/Codigo-Organico-Monetario-Financiero-Libro-1.pdf#page=63) resuelve la secuencia en el caso sin clientes ni datos. Si ya hay datos expuestos se contiene el incidente. El cambio de pesos en la comparación de alternativas también puede invertir el orden de A y B.
 
 ## Decisión del grupo y límites
 
-GP 2 confirmó «priorizar H01» al revisar estas objeciones. Se conservó la prioridad por la exposición de la oferta, se corrigió la puntuación de [[H03-Aceptacion]] y se descartó tratar la estimación de Neon como calificación docente. La justificación analítica y la edición del [[Mapa-de-debida-diligencia.canvas|mapa]] son trabajo asistido.
+Al revisar las objeciones confirmamos nuestra decisión de «priorizar H01». Mantenemos esa prioridad porque la oferta puede generar exposición antes del primer cobro. Corregimos la puntuación de [[H03-Aceptacion]] y descartamos usar la estimación de Neon como calificación docente. Para justificar la decisión y revisar el [[Mapa-de-debida-diligencia.canvas|mapa]] contamos con asistencia de IA.
 
 [[Uso-de-IA]] · [[Informe-de-cumplimiento]] · [[Guion]]

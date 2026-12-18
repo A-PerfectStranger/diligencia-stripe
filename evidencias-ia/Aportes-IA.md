@@ -1,6 +1,6 @@
 # Aportes jurídicos a la interacción de prioridad
 
-Contexto adicional entregado al agente de riesgos. La siguiente copia conserva el orden y la numeración del registro de coordinación. Las afirmaciones preliminares se contrastan en [[N02-Datos]], [[N03-Comercio]] y [[N08-Pagos]]. En particular, el art. 246 del Código de Comercio llevó a exigir el texto íntegro de las condiciones en [[V03-Prueba]].
+Reunimos aquí el contexto adicional que recibió el agente de riesgos. Conservamos el orden y la numeración del registro de coordinación. Las afirmaciones preliminares se contrastan en [[N02-Datos]], [[N03-Comercio]] y [[N08-Pagos]]. En particular, el art. 246 del Código de Comercio llevó a exigir el texto íntegro de las condiciones en [[V03-Prueba]].
 
 ```text
 1. /root/derecho

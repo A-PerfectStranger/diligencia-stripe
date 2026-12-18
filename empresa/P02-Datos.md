@@ -1,6 +1,6 @@
 # P02 · Destinos de los datos
 
-**El mismo pedido puede tener varias finalidades.** Ejecutar el pago por instrucciones del comercio y decidir cómo prevenir fraude para toda la plataforma exigen identificar por separado quién decide el uso de los datos y desde qué países se accede a ellos.
+**Distinguimos dos usos de los datos del pedido.** Uno permite ejecutar el pago por instrucciones del comercio. El otro permite prevenir el fraude en toda la plataforma. En cada caso preguntamos quién decide la finalidad y desde qué país se accede a los datos.
 
 ## Lo que declara Stripe
 
@@ -10,7 +10,7 @@ La [lista de subencargados · List of Sub-processors](https://stripe.com/legal/s
 
 ## Inventario preliminar de EC-1
 
-Los ejemplos son hipótesis para contrastar con contratos y configuraciones. El identificador de pedido puede seguir vinculado a una persona aunque se retire su nombre.
+Planteamos estas hipótesis para contrastarlas con los contratos y la configuración real. El identificador de pedido puede seguir vinculado a una persona aunque se retire su nombre.
 
 | Trayecto y finalidad | Campos que habría que rastrear | Función que debe comprobarse |
 |---|---|---|
@@ -19,11 +19,11 @@ Los ejemplos son hipótesis para contrastar con contratos y configuraciones. El 
 | Pasarela → antifraude con acceso desde EE. UU. | IP, dispositivo, importe, identificador y resultado de riesgo | Stripe EC sería responsable si define el análisis para proteger su plataforma. Identificar quién decide sobre bloqueos y revisiones. |
 | Pasarela → comercio y soporte en nube | Referencia, estado, hora y registros de entrega | Distinguir el aviso al comercio del posible acceso de proveedores a copias de soporte. |
 
-**Dos tratamientos que conviene separar.** Si el proveedor de nube en EE. UU. solo trata datos por instrucciones documentadas y sin fines propios, el encargo queda fuera del concepto de transferencia según la [Resolución SPDP-SPD-2026-0004-R · art. 23](https://www.spdp.gob.ec/wp-content/uploads/2026/12/SPDP-SPD-2026-0004-R.pdf). Si, como hipótesis, Stripe EC envía datos a Stripe, LLC en EE. UU. y esta última reutiliza información personal para su propio sistema antifraude, hay que examinar la comunicación internacional entre responsables en [[N02-Datos]]. El DPA distingue funciones de Stripe y menciona el destino estadounidense, pero no acredita esa combinación concreta de entidades y fines en Ecuador. Pedir el convenio intragrupo, el control societario y la configuración. Una empresa antifraude ajena al grupo no puede acogerse al supuesto intragrupo.
+**Por qué importa el papel del receptor.** Si el proveedor de nube en EE. UU. solo trata datos por instrucciones documentadas y sin fines propios, el encargo queda fuera del concepto de transferencia según la [Resolución SPDP-SPD-2026-0004-R · art. 23](https://www.spdp.gob.ec/wp-content/uploads/2026/12/SPDP-SPD-2026-0004-R.pdf). Si, como hipótesis, Stripe EC envía datos a Stripe, LLC en EE. UU. y esta última reutiliza información personal para su propio sistema antifraude, examinaríamos la comunicación internacional entre responsables en [[N02-Datos]]. El DPA distingue funciones de Stripe y menciona el destino estadounidense, pero no acredita esa combinación concreta de entidades y fines en Ecuador. Pediríamos el convenio intragrupo, el control societario y la configuración. Una empresa antifraude ajena al grupo no puede acogerse al supuesto intragrupo.
 
 ## Prueba que pediríamos
 
-Para el pedido sintético de [[P01-Pasarela]], Privacidad e Ingeniería deben cotejar el esquema de campos con las salidas de red y los accesos remotos, incluidas copias, diagnósticos y respaldos. Identificar entidad receptora, país, propósito, instrucciones, mecanismo jurídico y fecha de supresión por destino. Un contrato global o una lista pública de proveedores no resuelven por sí solos esta revisión.
+Para el pedido sintético de [[P01-Pasarela]], Privacidad e Ingeniería deben cotejar el esquema de campos con las salidas de red y los accesos remotos, incluidas copias, diagnósticos y respaldos. Por cada destino pediríamos el nombre de la entidad receptora, país, propósito, instrucciones, mecanismo jurídico y fecha de supresión. Un contrato global o una lista pública de proveedores no resuelven por sí solos esta revisión.
 
 **Seguir el hallazgo** · [[N02-Datos]] → [[H02-Transferencia]] → [[A02-Destinos]] → [[V02-Trazas]]
 

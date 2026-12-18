@@ -1,6 +1,6 @@
 # Contexto de las dos consultas
 
-Documento de trabajo suministrado a [[IA01-Fuente]] e [[IA02-Decision]]. Se conserva el texto de entrada para distinguir la hipótesis inicial de la decisión posterior de bloquear también la oferta. La referencia al art. 113 del Código Orgánico Monetario y Financiero quedó sustentada en [[N08-Pagos]].
+En [[IA01-Fuente]] e [[IA02-Decision]] partimos de este documento de trabajo. Conservamos el texto de entrada para distinguir la hipótesis inicial de la decisión posterior de bloquear también la oferta. La referencia al art. 113 del Código Orgánico Monetario y Financiero quedó sustentada en [[N08-Pagos]].
 
 ```text
 # Encargo compartido. Consigna académica y matriz de requisitos

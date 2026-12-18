@@ -1,6 +1,6 @@
 # C01 · PayPal y Venmo ante la FTC
 
-**Una notificación de pago puede inducir al comercio a entregar un pedido antes de que el dinero esté disponible.** En EC-1 esto cambia cómo probamos el abono, los permisos y los avisos antes del lanzamiento.
+**Una notificación de pago puede inducir al comercio a entregar un pedido antes de que el dinero esté disponible.** Esa lección nos llevó a revisar cómo probaríamos el abono, los permisos y los avisos antes del lanzamiento.
 
 ## Lo que consta en el expediente C-4651
 
@@ -14,14 +14,14 @@ Copias de la FTC para lectura sin conexión · [[FTC-Queja.pdf|Alegaciones]] · 
 
 ## Qué cambia para Stripe EC
 
-En ambos diseños el receptor puede actuar a partir de un aviso digital. Venmo gestionaba saldos entre personas y tenía funciones sociales. En [[P01-Pasarela]] el adquirente paga directamente al comercio y [[P02-Datos]] prevé avisos entre servidores. La orden estadounidense no determina la habilitación ecuatoriana ni la licitud de una transferencia internacional.
+Comparamos ambos servicios porque el receptor puede decidir si entrega un pedido basándose en un aviso digital. Venmo gestionaba saldos entre personas y tenía funciones sociales. En [[P01-Pasarela]] el adquirente paga directamente al comercio y [[P02-Datos]] prevé avisos entre servidores. La orden estadounidense no determina la habilitación ecuatoriana ni la licitud de una transferencia internacional.
 
-| Comprobación inicial | Prueba que añadimos por el caso |
+| Comprobación inicial | Qué comprobaríamos a partir del caso |
 |---|---|
-| El aviso llega y la firma es válida. | Simular una autorización de USD 40 sin liquidación. Comparar pantalla y aviso al comercio. Ninguno puede indicar fondos acreditados. |
-| El titular excluye el diagnóstico opcional. | Dar al comercio un permiso más amplio en otro ajuste. Comprobar en el receptor que el campo sigue excluido, también al reintentar. |
-| Existe un aviso de privacidad. | Probar su visibilidad y entrega antes de recoger datos en [[P03-Alta]]. Verificar alerta al canal previo al cambiar el correo y conservar constancia en [[V03-Prueba]]. |
-| Se promete seguridad. | Contrastar cada afirmación pública con alcance técnico, plan escrito y última evaluación en [[N07-Ciberseguridad]]. Retirar afirmaciones sin respaldo. |
+| El aviso llega y la firma es válida. | Simularíamos una autorización de USD 40 sin liquidación. Compararíamos la pantalla y el aviso al comercio. Ninguno puede indicar fondos acreditados. |
+| El titular excluye el diagnóstico opcional. | Daríamos al comercio un permiso más amplio en otro ajuste. Comprobaríamos en el receptor que el campo sigue excluido, también al reintentar. |
+| Existe un aviso de privacidad. | Probaríamos su visibilidad y entrega antes de recoger datos en [[P03-Alta]]. Al cambiar el correo, comprobaríamos que se alerta al canal anterior y conservaríamos constancia en [[V03-Prueba]]. |
+| Se promete seguridad. | Contrastaríamos cada afirmación pública con alcance técnico, plan escrito y última evaluación en [[N07-Ciberseguridad]]. Pediríamos retirar las afirmaciones sin respaldo. |
 
 Incorporamos estos criterios a la decisión [[D01-Prioridad]]. Los criterios locales son la información previa sobre acreditación de [[N08-Pagos]] (codificación monetaria, art. 167) y la información al titular de [[N02-Datos]] (LOPDP, art. 12). Las pruebas son controles propuestos por el equipo.
 

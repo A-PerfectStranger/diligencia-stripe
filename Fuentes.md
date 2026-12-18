@@ -1,8 +1,8 @@
 # Fuentes · Stripe en Ecuador
 
-**Consulta del 17 y 18 de diciembre de 2026, UTC.** Para comprobar la primera decisión, buscar «Pasarela de pago» en el art. 166.2 de la codificación y «ofrezcan u operen» en el art. 113 del código. La función y el momento de la oferta determinan la recomendación de [[D01-Prioridad]].
+**Consultamos estas fuentes el 17 y el 18 de diciembre de 2026 (UTC).** Para fundamentar [[D01-Prioridad]] buscamos «Pasarela de pago» en el art. 166.2 de la codificación y «ofrezcan u operen» en el art. 113 del Código Orgánico Monetario y Financiero. En [[Notas de análisis]] explicamos por qué importa el momento de la oferta.
 
-En cada sección se enlazan los documentos originales o sus copias en portales institucionales. Las notas explican los artículos, las fechas de corte del texto y sus límites. Una publicación histórica se lee con sus reformas. Conviene volver a consultar el Registro Oficial y el catastro antes de cualquier lanzamiento. Las páginas comerciales acreditan lo declarado por la empresa, sin demostrar una implantación local.
+Enlazamos cada documento original o la copia que encontramos en un portal institucional. Leemos las publicaciones históricas junto con sus reformas. Antes de cualquier lanzamiento volveríamos a consultar el Registro Oficial y el catastro. Usamos las páginas comerciales para identificar lo que declara Stripe. La operación local sigue siendo hipotética.
 
 ## Pagos y entrada al mercado
 
@@ -17,9 +17,9 @@ En cada sección se enlazan los documentos originales o sus copias en portales i
 - [Reglamento a la Ley Fintech · Decreto 903, art. 5, p. 18](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNWNmNDA5MjgtOTZmZS00OTg2LTkzZmQtZmJjZTFlZjljYzQzLnBkZiJ9#page=18)
 - [Superintendencia de Bancos · índice de la codificación para contrastar capítulos y reformas](https://www.superbancos.gob.ec/bancos/codificacion-de-las-normas-de-la-sb/)
 
-La [[Codificacion-BCE.pdf#page=62|copia local]] reproduce el primer PDF de esta sección. Para el art. 166.8 leer también la reforma JPRFM-2026-048-T, en vigor desde su expedición el 06-11-2026. La exposición incluye copias del [[COMF-Libro-I.pdf#page=63|art. 113 del COMF]] y del [[Catastro-BCE.pdf#page=2|catastro al 10 de diciembre]].
+Conservamos una [[Codificacion-BCE.pdf#page=62|copia local de la codificación]]. Para interpretar el art. 166.8 consultamos también la reforma JPRFM-2026-048-T, en vigor desde su expedición el 06-11-2026. La exposición incluye copias del [[COMF-Libro-I.pdf#page=63|art. 113 del COMF]] y del [[Catastro-BCE.pdf#page=2|catastro al 10 de diciembre]].
 
-Volver a [[N08-Pagos]].
+Análisis relacionado · [[N08-Pagos]].
 
 ## Prevención de lavado
 
@@ -29,9 +29,9 @@ Volver a [[N08-Pagos]].
 - [Reglamento General de la ley de prevención de lavado, Decreto Ejecutivo 298, arts. 42–47, 56 y 60–66](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMmYxYTdkZDctYTY4Ny00NDk2LTk4OTQtNDc2MTJiZjlkN2NjLnBkZiJ9)
 - [Ley Orgánica de Transparencia Social · reformatoria tercera f, g, i y j, RO 112, tercer suplemento, 28-08-2025, pp. 44–46](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiM2U4ZDA4ODQtMThkMC00MjBiLWE1M2ItYjE5MDNmMDM1OTllLnBkZiJ9#page=44)
 
-Para el art. 37, el capítulo de control de la Superintendencia de Bancos recoge la resolución SB-2025-02322 de 25-09-2025 y su reforma SB-2026-2377 de 29-07-2026. Contrastar siempre las instrucciones sectoriales antes de reportar.
+Para el art. 37, el capítulo de control de la Superintendencia de Bancos recoge la resolución SB-2025-02322 de 25-09-2025 y su reforma SB-2026-2377 de 29-07-2026. Antes de reportar, contrastaríamos las instrucciones sectoriales.
 
-Volver a [[V01-Permiso]].
+Análisis relacionado · [[V01-Permiso]].
 
 ## Stripe y el flujo de pago
 
@@ -57,9 +57,9 @@ Volver a [[V01-Permiso]].
 - [Stripe · seguridad y cumplimiento](https://docs.stripe.com/security), [Elements y tokenización](https://docs.stripe.com/payments/elements) y [licencia de stripe-node](https://raw.githubusercontent.com/stripe/stripe-node/master/LICENSE)
 - [PCI SSC · biblioteca de PCI DSS](https://www.pcisecuritystandards.org/document_library/) y [boletín de publicación de v4.0.1](https://blog.pcisecuritystandards.org/just-published-pci-dss-v4-0-1)
 
-Los términos locales son comparadores. Los ejemplos técnicos de [[V01-Permiso]] sirven para pedir pruebas de alcance. Las páginas del Consejo permiten identificar la edición, sin certificar a Stripe EC ni sustituir el informe exigido por el BCE.
+Usamos las condiciones de México y Brasil como referencias para comparar modelos de negocio. Los ejemplos técnicos de [[V01-Permiso]] sirven para pedir pruebas de alcance. Las páginas del Consejo permiten identificar la edición, sin certificar a Stripe EC ni sustituir el informe exigido por el BCE.
 
-Volver a [[E01-Stripe]].
+Análisis relacionado · [[E01-Stripe]].
 
 ## Caso PayPal y Venmo
 
@@ -69,7 +69,7 @@ Volver a [[E01-Stripe]].
 
 Si falla el índice de la FTC, las dos fuentes primarias se pueden abrir sin conexión, [[FTC-Queja.pdf|queja]] y [[FTC-Orden.pdf|orden]].
 
-Volver a [[C01-Caso]].
+Análisis relacionado · [[C01-Caso]].
 
 ## Datos personales
 
@@ -88,7 +88,7 @@ Volver a [[C01-Caso]].
 - [SPDP-SPD-2025-0003-R · guía de gestión de riesgos y evaluación de impacto, capítulos I y II](https://www.spdp.gob.ec/wp-content/uploads/2026/11/03.01.01-SPDP-SPD-2025-0003-R-Guia-Gest-de-Riesg-y-Ev-Imp-signed.pdf)
 - [SPDP-SPD-2025-0022-R · cálculo de multas](https://www.spdp.gob.ec/wp-content/uploads/2026/11/22.01.01-SPSP-SPD-2025-0022-R-Calculo-de-multas-aplicables-a-infracciones-leves-y-graves-signed.pdf) y [modelo para sanciones, MPRIV-1](https://www.spdp.gob.ec/wp-content/uploads/2026/11/22.02-Modelo-calculo-sanciones-administrativas.pdf)
 
-Volver a [[N02-Datos]].
+Análisis relacionado · [[N02-Datos]].
 
 ## Comercio electrónico, representación y contratos
 
@@ -99,7 +99,7 @@ Volver a [[N02-Datos]].
 - [Ley Orgánica para la Transformación Digital y Audiovisual · arts. 62–63](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiN2U1MmIzZDctMGJhNS00YzU4LWE0NzQtMDBlMTlmY2JlMTI3LnBkZiJ9)
 - [Aduana · Código de Comercio, copia consultable de los arts. 243–246](https://www.aduana.gob.ec/gacnorm/data/CODIGO-DE-COMERCIO.pdf)
 
-Volver a [[N03-Comercio]].
+Análisis relacionado · [[N03-Comercio]].
 
 ## Delitos informáticos y ciberseguridad
 
@@ -111,9 +111,9 @@ Volver a [[N03-Comercio]].
 - [Ley Orgánica Reformatoria a Varios Cuerpos Legales para el Fortalecimiento de las Capacidades Institucionales del Estado frente al Crimen Organizado, Ley Antimafias · RO 407, octavo suplemento, 11-11-2026, arts. 16–18](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNDhmODk3ZDktMTRhNC00YTM1LWEyN2EtZGMxOWI2ZjU1Y2UyLnBkZiJ9#page=20)
 - [Registro Oficial · índice de ciberseguridad](https://www.registroficial.gob.ec/?s=ciberseguridad) y [MINTEL · reglamentos](https://www.telecomunicaciones.gob.ec/reglamentos/)
 
-Para [[N07-Ciberseguridad]] se buscaron «ciberseguridad», «estándares mínimos nacionales», «incidentes de seguridad digital», «servicios esenciales e infraestructura» y «hacking ético». El resultado negativo sobre instrumentos de desarrollo queda limitado a los índices y términos consultados.
+Para [[N07-Ciberseguridad]] buscamos «ciberseguridad», «estándares mínimos nacionales», «incidentes de seguridad digital», «servicios esenciales e infraestructura» y «hacking ético». El resultado negativo sobre instrumentos de desarrollo queda limitado a los índices y términos consultados.
 
-Volver a [[N01-COIP]].
+Análisis relacionado · [[N01-COIP]].
 
 ## Acceso a la información
 
@@ -122,7 +122,7 @@ Volver a [[N01-COIP]].
 - [Registro Oficial · LOTAIP, RO 245](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzA2NDc3NGYtMzIzMS00MGU5LTkzYTItNzJjMTZlNmExNzk5LnBkZiJ9) y [Decreto 124, RO 484, desde p. 16](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiM2IwZjEzODItNWU4My00OTYzLWI0YzYtM2ZjYjQyMGQxY2I1LnBkZiJ9#page=16)
 - [Corte Constitucional · sentencia 21-23-IN/24, decisión sobre la transitoria novena, p. 63](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMjQyYjIzNmEtMzQ1NS00NjhkLWIzYjctZDc0ODA5NmYyYTdjLnBkZiJ9#page=63)
 
-Volver a [[N04-Transparencia]].
+Análisis relacionado · [[N04-Transparencia]].
 
 ## Software y derechos de autor
 
@@ -132,7 +132,19 @@ Volver a [[N04-Transparencia]].
 - [SENADI · Tarifario 2026, registro de programas y contratos, filas 114, 120 y 126](https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/03/TASAS-SENADI-2026.pdf)
 - [Registro Oficial · reforma del COESCCI de 19-06-2025, RO 63, tercer suplemento, arts. 1–4](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMGU4ODFiZGYtNmI5Yy00YmNkLWIzNjUtNGU2NGE2ZDU2Mjc3LnBkZiJ9#page=8) e [índice de reformas](https://www.registroficial.gob.ec/?s=reformatoria+al+c%C3%B3digo+org%C3%A1nico+de+la+econom%C3%ADa)
 
-Volver a [[N05-Software]].
+Análisis relacionado · [[N05-Software]].
+
+## Qué conservamos para la consulta sin conexión
+
+Comprimimos cinco documentos oficiales y nuestro cartel. Las copias de lectura conservan la paginación, el texto y los enlaces. Para identificar el original consultado usamos estas huellas SHA-256. El validador comprueba por separado los archivos comprimidos de la bóveda.
+
+| Original consultado | SHA-256 antes de la compresión |
+|---|---|
+| [[COMF-Libro-I.pdf]] | `63910ef0ca68dee09f89737f8aa828a0fd29334243ffc8421dd10c3ad78e326d` |
+| [[Catastro-BCE.pdf]] | `200cf6895569074e36e02ab66cd2fde657359f2281751320c48c7ebafcb4b236` |
+| [[Codificacion-BCE.pdf]] | `10b62fe31d2abbb90a3cc25eda0da4925f26ac8e6256641f79311b9cb4c5cf0f` |
+| [[FTC-Orden.pdf]] | `4ccb539ac60bbca73c8a039d6ec5248ac139f35d9839fe12e53fe9ff51c84013` |
+| [[FTC-Queja.pdf]] | `7e1caeed3ffe76a2b27055aee6a276084b24b5af12cc17f8ea1e2b87514aa2f7` |
 
 ## Documentación técnica de la bóveda
 
@@ -141,6 +153,6 @@ Volver a [[N05-Software]].
 - [Ayuda de Obsidian · Enlaces internos](https://obsidian.md/help/links)
 - [Ayuda de Obsidian · Plantillas](https://obsidian.md/help/plugins/templates)
 
-La matriz ordinal de [[D01-Prioridad]] es una estimación académica. La limitación del alcance de las pruebas se documenta en [[Ensayo]]. Para reconstruir los contrastes asistidos por IA, consultar [[Uso-de-IA]].
+La matriz ordinal de [[D01-Prioridad]] es una estimación académica. En [[Ensayo]] indicamos los límites de las pruebas y en [[Uso-de-IA]] explicamos cómo contrastamos las respuestas.
 
 [[README]] · [[N06-Contratos]] · [[N07-Ciberseguridad]] · [[Mapa-de-debida-diligencia.canvas]]

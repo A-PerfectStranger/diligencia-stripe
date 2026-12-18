@@ -1,6 +1,6 @@
 # P01 · Del pedido al adquirente
 
-**Stripe EC transmitiría la solicitud de autorización.** El adquirente afiliaría y pagaría directamente al comercio. Para decidir si se puede lanzar la pasarela hay que verificar por separado quién mueve los mensajes y quién mueve el dinero.
+**Stripe EC transmitiría la solicitud de autorización.** El adquirente afiliaría y pagaría directamente al comercio. Seguimos por separado la orden y el dinero para identificar qué servicio prestaría cada empresa.
 
 ## Tecnología documentada
 
@@ -10,7 +10,7 @@ La [API de Stripe · The Checkout Session object](https://docs.stripe.com/api/ch
 
 ## Recorrido propuesto en EC-1
 
-Ejemplo de diseño con un pedido ficticio de **USD 40**. Solo se permitirían ensayos con datos sintéticos mientras se resuelve la habilitación.
+Seguimos un pedido ficticio de **USD 40**. Mientras se resuelve la habilitación, proponemos trabajar únicamente con datos de prueba.
 
 1. **Comercio → pasarela.** Tras el alta, el servidor del comercio solicita por API una sesión para el pedido y su importe. El navegador abre la página alojada.
 2. **Comprador → pasarela.** El comprador introduce los datos de tarjeta allí. Proponemos mantener el número completo fuera del servidor del comercio. La [guía de seguridad de Stripe · Use low risk integrations](https://docs.stripe.com/security/guide) explica cómo reducir esa exposición.
@@ -18,11 +18,11 @@ Ejemplo de diseño con un pedido ficticio de **USD 40**. Solo se permitirían en
 4. **Pasarela → comercio.** Además de consultar el estado, el comercio verifica la autenticidad del aviso y descarta entregas duplicadas según [Stripe · Handle duplicate events y Verify events are sent from Stripe](https://docs.stripe.com/webhooks).
 5. **Adquirente → comercio.** El adquirente liquida directamente al comercio. El aviso técnico y la liquidación bancaria dejan rastros distintos.
 
-**Autenticación.** En la variante con tarjeta vinculada, comprobar la autenticación del alta de tarjeta aunque el importe sea mínimo. Sin vinculación, el emisor debe autenticar antes del pago web. Preservar el resultado y la referencia del emisor, sin guardar secretos. La autenticación del titular, la autorización del cargo y el abono son hechos distintos. Véanse [[N07-Ciberseguridad]] y [[V01-Permiso]], norma de tarjetas, arts. 17 y 28.
+**Autenticación.** En la variante con tarjeta vinculada, comprobaríamos la autenticación al registrarla aunque el importe sea mínimo. Sin vinculación, el emisor debe autenticar antes del pago web. Conservaríamos el resultado y la referencia del emisor, sin guardar secretos. La autenticación del titular, la autorización del cargo y el abono son hechos distintos. Véanse [[N07-Ciberseguridad]] y [[V01-Permiso]], norma de tarjetas, arts. 17 y 28.
 
 ## Qué falta demostrar
 
-Solicitar a Operaciones el convenio de afiliación, las cuentas de destino y una conciliación simulada que conecte pedido, autorización y liquidación. Si el dinero pasa por una cuenta concentradora de Stripe EC, hay que reclasificar el modelo. Para controlar el lanzamiento, Ingeniería separaría claves y entornos, como documenta [Stripe · Sandbox versus live mode](https://docs.stripe.com/keys). Esta posibilidad técnica no demuestra que el bloqueo exista.
+Pediríamos a Operaciones el convenio de afiliación, las cuentas de destino y una conciliación simulada que conecte pedido, autorización y liquidación. Si el dinero pasa por una cuenta concentradora de Stripe EC, revisaríamos la clasificación del servicio. Para controlar el lanzamiento, Ingeniería separaría claves y entornos, como documenta [Stripe · Sandbox versus live mode](https://docs.stripe.com/keys). Esta posibilidad técnica no demuestra que el bloqueo exista.
 
 **Seguir el hallazgo** · [[N08-Pagos]] → [[H01-Habilitacion]] → [[A01-Acceso]] → [[V01-Permiso]]
 

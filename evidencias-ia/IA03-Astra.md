@@ -1,16 +1,16 @@
 # IA03 · Astra y el momento de la autorización
 
-**Objetivo.** Comprobar si una pasarela que transmite la orden sin custodiar el dinero podría ofrecer el servicio mientras solicita autorización.
+**Objetivo.** Queríamos comprobar si una pasarela que transmite la orden sin custodiar el dinero podría ofrecer el servicio mientras solicita autorización.
 
-**Herramienta, modelo y fecha.** Conversación exportada de ChatGPT con trabajo en Codex. El modelo usado es GPT-6.3 Astra con esfuerzo Extra High. La exportación marca 17 de diciembre de 2026, 21:50:30. Los registros de trabajo [[IA01-Fuente]] y [[IA02-Decision]] sitúan la consulta el día 17. La hora de exportación no fecha cada mensaje.
+**Herramienta, modelo y fecha.** Usamos GPT-6.3 Astra con esfuerzo Extra High en una conversación de ChatGPT con trabajo en Codex. La exportación marca 17 de diciembre de 2026, 21:50:30. Los registros de trabajo [[IA01-Fuente]] y [[IA02-Decision]] sitúan la consulta el día 17. La hora de exportación no fecha cada mensaje.
 
-**Configuración y contexto.** Se observan análisis de archivos, terminal, consulta de fuentes públicas, delegación y pruebas de Obsidian. El encargo y la consigna con rúbrica están abajo. El estado de los ajustes personalizados y los parámetros de API no figuran en la exportación.
+**Configuración y contexto.** En el registro identificamos análisis de archivos, terminal, consulta de fuentes públicas, delegación y pruebas de Obsidian. El encargo y la consigna con rúbrica están abajo. El estado de los ajustes personalizados y los parámetros de API no figuran en la exportación.
 
 Archivo de origen «Conversacion_Astra_6.3_Extra_High.md». SHA-256 de los bytes adjuntos, antes de normalizar los saltos de línea, `686c7581328ef0df1b02b8961631d0a10b98b786d5ef7bb0fec0baaa74e116cf`.
 
 ## Mensajes en orden y fragmentos de respuesta
 
-Se conserva la sintaxis de exportación, incluidas barras y secuencias de escape. Los bloques son citas históricas. Se omiten las partes de las respuestas que no se transcriben expresamente.
+Conservamos la sintaxis de exportación, incluidas barras y secuencias de escape. Los bloques son citas históricas. Indicamos dónde omitimos partes de las respuestas.
 
 ### 1 · Encargo inicial
 
@@ -217,7 +217,7 @@ No utilices una calificación autogenerada de 100/100 como\
 
 ### 3 · Datos administrativos y respuesta jurídica
 
-Se omite el mensaje administrativo de identificación del grupo y elección del nombre del ZIP por contener datos personales ajenos al análisis jurídico. Del tercer bloque de respuesta se omite lo anterior y lo posterior al siguiente párrafo.
+Omitimos el mensaje administrativo de identificación del grupo y elección del nombre del ZIP por contener datos personales ajenos al análisis jurídico. Del tercer bloque de respuesta omitimos lo anterior y lo posterior al siguiente párrafo.
 
 ~~~~text
 Comprobé en el artículo 113 del Código Monetario que la sanción alcanza a quien ofrece el servicio sin autorización. Eso cambia la primera medida del expediente. El bloqueo debe cubrir también la oferta comercial y el alta de comercios. Además, ya pude abrir una bóveda de prueba en Obsidian 1.15.1 con un perfil aislado.
@@ -251,14 +251,14 @@ Centrate en subir los cambios a git también, despues continuas con las revision
 Reintenta el push, termina la verificación y vuelve a hacer push si hay cambios. Enfócate en terminar la consigna
 ~~~~
 
-Se omiten las respuestas de seguimiento operativo.
+Omitimos las respuestas de seguimiento operativo.
 
 ## Contraste y resultado
 
-La [codificación del BCE, arts. 90.25 y 166.2](https://www.bce.fin.ec/wp-content/uploads/JPRM/resoluciones/CODIFICACION-JPRM-2025-006-M.pdf#page=62) incluye la pasarela entre los servicios sujetos a autorización. La [norma sancionadora, COMF, art. 113](https://www.bce.fin.ec/wp-content/uploads/BCE/normativa/Codigo-Organico-Monetario-Financiero-Libro-1.pdf#page=63) emplea «ofrezcan u operen». Se confirma el riesgo previo al primer cobro. Bloquear el alta es una medida preventiva inferida y el acto del BCE determina el alcance del permiso (art. 180). En el segundo fragmento se cotejó el art. 246 del [Código de Comercio](https://www.aduana.gob.ec/gacnorm/data/CODIGO-DE-COMERCIO.pdf) con [[N03-Comercio]]. Una URL aislada no permite reconstruir las condiciones íntegras incluidas en el mensaje.
+La [codificación del BCE, arts. 90.25 y 166.2](https://www.bce.fin.ec/wp-content/uploads/JPRM/resoluciones/CODIFICACION-JPRM-2025-006-M.pdf#page=62) incluye la pasarela entre los servicios sujetos a autorización. La [norma sancionadora, COMF, art. 113](https://www.bce.fin.ec/wp-content/uploads/BCE/normativa/Codigo-Organico-Monetario-Financiero-Libro-1.pdf#page=63) emplea «ofrezcan u operen». De esa expresión concluimos que el riesgo puede surgir antes del primer cobro. Bloquear el alta es una medida preventiva inferida y el acto del BCE determina el alcance del permiso (art. 180). Para verificar el segundo fragmento cotejamos el art. 246 del [Código de Comercio](https://www.aduana.gob.ec/gacnorm/data/CODIGO-DE-COMERCIO.pdf) con [[N03-Comercio]]. Una URL aislada no permite reconstruir las condiciones íntegras incluidas en el mensaje.
 
 ## Decisión y alcance
 
-Al revisar la auditoría se recibió la respuesta humana «priorizar H01». [[D01-Prioridad]] justifica atenderlo desde la oferta. El expediente adopta el bloqueo propuesto en [[A01-Acceso]] y el cotejo de [[V01-Permiso]]. La respuesta no recoge una aprobación separada del diseño de bloqueo ni una revisión personal de los artículos. Esas distinciones permiten defender la decisión sin atribuir al grupo acciones no acreditadas.
+Nuestra decisión fue «priorizar H01». En [[D01-Prioridad]] explicamos por qué empezamos por la oferta. El bloqueo de [[A01-Acceso]] y el cotejo de [[V01-Permiso]] son la forma en que proponemos llevar esa decisión a la práctica. La frase citada confirma la prioridad. No acredita por sí sola la aprobación de cada detalle técnico ni la comprobación personal de cada artículo.
 
 [[Uso-de-IA]] · [[N08-Pagos]] · [[IA04-Neon]]

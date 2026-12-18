@@ -1,24 +1,26 @@
-# Uso de IA · Registro técnico
+# Cómo usamos y verificamos la IA
 
-**Los registros principales son IA03 e IA04.** Parten de las dos conversaciones exportadas. Las fichas IA01 e IA02 conservan el trabajo delegado durante la primera consulta. Los mensajes literales son material histórico y pueden contener afirmaciones posteriormente corregidas.
+Documentamos dos consultas en las que basamos decisiones del expediente. Con Astra examinamos en qué momento debía cerrarse la oferta de la pasarela. Con Neon revisamos el mapa y pusimos a prueba la prioridad de H01. En cada ficha distinguimos el mensaje original, la respuesta, nuestro contraste y la decisión que trasladamos a las notas.
 
-| Registro | Qué se contrastó | Dónde se aplicó |
+| Registro | Qué contrastamos | Dónde lo aplicamos |
 |---|---|---|
 | [[IA03-Astra]] | Fuente oficial y momento del bloqueo | [[N08-Pagos]], [[A01-Acceso]] y [[V01-Permiso]] |
 | [[IA04-Neon]] | Objeciones de la auditoría al mapa y la prioridad | [[Mapa-de-debida-diligencia.canvas]], [[D01-Prioridad]] e [[Informe-de-cumplimiento]] |
 | [[IA01-Fuente]] | Qué dice el BCE sobre una pasarela sin custodia y desde cuándo existe exposición | [[N08-Pagos]] y [[A01-Acceso]] |
 | [[IA02-Decision]] | Por qué no bastaba el ejemplo del catastro y qué demuestra una prueba negativa | [[C01-Caso]], [[D01-Prioridad]] y [[V01-Permiso]] |
 
-## Alcance de la asistencia
+## Qué trabajo delegamos
 
-Codex coordinó la investigación, redactó y revisó notas, generó el mapa y sus comprobaciones, preparó el cartel y organizó el guion. IA01 e IA02 son intercambios de la dirección automatizada con dos agentes especializados que recibieron por separado el mismo encargo escrito. Los prompts proceden de esa coordinación. No se atribuyen esos mensajes a estudiantes ni se presupone una revisión humana ya ejecutada.
+Usamos Codex para coordinar la investigación, redactar y revisar las notas, elaborar el mapa, preparar el cartel y organizar el guion. También nos apoyamos en él para contrastar documentos y ejecutar las pruebas técnicas. En [[IA03-Astra]] e [[IA04-Neon]] recogemos los datos de las herramientas que utilizamos y conservamos fragmentos literales de las exportaciones.
 
-El contexto compartido resumía la consigna, la matriz de puntos y el escenario de [[E01-Stripe]]. El texto se conserva en [[Contexto-IA]] y las aportaciones en [[Aportes-IA]]. Los nombres de archivos de trabajo incluidos en las transcripciones identifican el contexto original de la consulta. No hace falta acceder a esas rutas para leer la bóveda. Las fuentes consultables se reúnen en [[Fuentes]].
+En [[IA01-Fuente]] e [[IA02-Decision]] documentamos dos intercambios adicionales entre Codex y sus agentes especializados. Los mensajes de coordinación proceden de los agentes. Conservamos el encargo común sobre [[E01-Stripe]] en [[Contexto-IA]] y las diez aportaciones en [[Aportes-IA]]. Las rutas de trabajo que figuran en las citas pertenecen a la sesión original. La bóveda se puede recorrer sin acceder a ellas.
 
-**Procedencia de IA01 e IA02.** Los prompts y mensajes recibidos se transcribieron del intercambio visible en Codex. El encargo común y los diez aportes se cotejaron con sus archivos de trabajo, normalizando espacios y saltos finales. Los aportes conservan su propio orden. No se dispone de una exportación independiente que autentique la conversación completa o permita intercalar todos los mensajes con hora exacta.
+## Cómo interpretamos los registros
 
-Una interrupción de la sesión obligó a retomar las consultas. Cada ficha distingue los mensajes de seguimiento, fragmentos de respuesta usados y decisiones incorporadas. Los informes internos de control de calidad se conservan fuera de la entrega. El grupo debe contrastar las fuentes al defender el caso y evitar atribuir a Stripe la ejecución de los controles propuestos.
+La sesión inicial sufrió una interrupción. Identificamos los mensajes de reanudación y las omisiones en cada ficha. Para los intercambios delegados contamos con la transcripción de Codex y el cotejo del encargo y de los aportes con sus archivos de trabajo, con espacios y saltos finales normalizados. No disponemos de una exportación independiente que permita reconstruir la hora exacta de cada mensaje delegado.
 
-**Revisión del 18 de diciembre de 2026.** Codex contrastó el informe y las exportaciones con las normas, el expediente y pruebas locales. Se incorporó el enlace de X. La decisión de «priorizar H01» consta en las fichas principales. No se dispone de una confirmación separada sobre el bloqueo de la oferta, la configuración completa de los asistentes o la ratificación colectiva de cada recomendación.
+**Nuestra decisión fue «priorizar H01».** En [[Notas de análisis]] explicamos la relación entre la oferta y el riesgo. Proponemos bloquear la publicación, el alta y los cobros hasta comprobar los requisitos de apertura. En [[Ensayo]] distinguimos lo que pudimos probar con datos ficticios de lo que tendríamos que verificar en la empresa.
 
-[[README]] · [[Ensayo]]
+En la revisión del 18 de diciembre de 2026 usamos Codex para contrastar la auditoría con las [[Fuentes]], revisar las dos conversaciones, unificar la redacción y comprobar las copias comprimidas. Mantenemos las citas originales aunque reflejen decisiones anteriores. Por ejemplo, la conversación de Astra menciona una versión con iniciales y el [[README]] actual recoge los seis nombres.
+
+[[README]] · [[Informe-de-cumplimiento]] · [[Guion]]

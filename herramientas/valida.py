@@ -158,25 +158,29 @@ def destino(origen, enlace, wiki):
 
 
 def validar():
-    for nombre in ["README.md", "Fuentes.md", "Uso-de-IA.md", "exposicion/Guion.md",
+    analisis = "Notas de análisis.md"
+    for nombre in ["README.md", analisis, "Fuentes.md", "Uso-de-IA.md", "exposicion/Guion.md",
                    "Informe-de-cumplimiento.md", "acciones/Responsables.md",
                    "evidencias-ia/IA03-Astra.md", "evidencias-ia/IA04-Neon.md",
                    "exposicion/Difusion.md", "evidencias-ia/IA01-Fuente.md", "evidencias-ia/IA02-Decision.md"]:
         exigir(nombre in NOTAS, f"falta {nombre}")
     exigir("lectura" in leer_json(".obsidian/appearance.json")["enabledCssSnippets"]
            and (RAIZ / ".obsidian/snippets/lectura.css").is_file(), "falta estilo del mapa")
+    # Huellas de la edición comprimida que se distribuye. Los originales
+    # consultados y sus huellas se identifican por separado en Fuentes.md.
     copias = {
-        "Codificacion-BCE.pdf": "10b62fe31d2abbb90a3cc25eda0da4925f26ac8e6256641f79311b9cb4c5cf0f",
-        "COMF-Libro-I.pdf": "63910ef0ca68dee09f89737f8aa828a0fd29334243ffc8421dd10c3ad78e326d",
-        "Catastro-BCE.pdf": "200cf6895569074e36e02ab66cd2fde657359f2281751320c48c7ebafcb4b236",
-        "FTC-Queja.pdf": "7e1caeed3ffe76a2b27055aee6a276084b24b5af12cc17f8ea1e2b87514aa2f7",
-        "FTC-Orden.pdf": "4ccb539ac60bbca73c8a039d6ec5248ac139f35d9839fe12e53fe9ff51c84013",
+        "COMF-Libro-I.pdf": "16ecf60eba909c634a8e8fcfbd665e85c25ae7ba1dd98fecc77565009c974fdd",
+        "Catastro-BCE.pdf": "d19419ff853eb194b91beb44b1274c34a02e6541e7b2b2ec07f719c53cd8cd9c",
+        "Codificacion-BCE.pdf": "de275b2ccc82a6f9e373eca60ef84354c9bc63b6e4cb3c645090e0d6bbe862c7",
+        "FTC-Orden.pdf": "5b341dab77eac010a33d0d65d409356f3d8d55e5e5bbc12b98cb0f4f7630464d",
+        "FTC-Queja.pdf": "9fad1eff1a6ef9fc6194d681300435a8b6c2fca93bf4959b86b865cdc3c20cb5",
+        "Pasarela.pdf": "7af2ed89bf12af10f094fd441f6f1c1ccb911fb7da982f38ad1163a02b0062e3",
     }
     for nombre, huella in copias.items():
         copia = RAIZ / "exposicion" / nombre
         exigir(hashlib.sha256(copia.read_bytes()).hexdigest() == huella,
                f"verificar edición y paginación de {nombre}")
-    print(f"Adjuntos · {len(copias)} copias oficiales verificadas por SHA-256")
+    print(f"Adjuntos · {len(copias)} PDF locales verificados por SHA-256")
     for ruta in (RAIZ / ".obsidian").glob("*.json"):
         leer_json(ruta)
     grafo = {MAPA: canvas()}
@@ -192,6 +196,13 @@ def validar():
                     internos += 1
                     grafo[nombre].add(archivo)
     exigir(MAPA in grafo["README.md"], "README no enlaza el Canvas")
+    exigir(analisis in grafo["README.md"], "README no enlaza la síntesis")
+    imprescindibles = {f + ".md" for ruta in RUTAS for f in ruta}
+    imprescindibles.update(f for f in NOTAS if f.startswith("normativa/"))
+    imprescindibles.update({"empresa/E01-Stripe.md", "hallazgos/C01-Caso.md",
+                            "hallazgos/D01-Prioridad.md", "Fuentes.md", MAPA})
+    faltantes = imprescindibles - grafo[analisis]
+    exigir(not faltantes, f"enlaces pendientes en la síntesis: {sorted(faltantes)}")
     for ruta in RUTAS:
         for origen, siguiente in zip(ruta, ruta[1:]):
             exigir(siguiente+".md" in grafo[origen+".md"], f"salto sin enlace: {origen} → {siguiente}")
