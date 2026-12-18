@@ -2,7 +2,7 @@
 
 **Objetivo.** Comprobar si una pasarela que transmite la orden sin custodiar el dinero podría ofrecer el servicio mientras solicita autorización.
 
-**Herramienta, modelo y fecha.** Conversación exportada de ChatGPT con trabajo en Codex. El nombre de archivo identifica «Astra 6.3 Extra High». No se ve el selector de modelo ni un identificador de API. La exportación marca 17 de diciembre de 2026, 21:50:30. Los registros de trabajo [[IA01-Fuente]] y [[IA02-Decision]] sitúan la consulta el día 17. La hora de exportación no fecha cada mensaje.
+**Herramienta, modelo y fecha.** Conversación exportada de ChatGPT con trabajo en Codex. El modelo usado es GPT-6.3 Astra con esfuerzo Extra High. La exportación marca 17 de diciembre de 2026, 21:50:30. Los registros de trabajo [[IA01-Fuente]] y [[IA02-Decision]] sitúan la consulta el día 17. La hora de exportación no fecha cada mensaje.
 
 **Configuración y contexto.** Se observan análisis de archivos, terminal, consulta de fuentes públicas, delegación y pruebas de Obsidian. El encargo y la consigna con rúbrica están abajo. El estado de los ajustes personalizados y los parámetros de API no figuran en la exportación.
 

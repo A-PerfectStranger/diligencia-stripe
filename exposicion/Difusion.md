@@ -18,14 +18,7 @@ La publicación muestra la primera versión del gráfico, con el supuesto, el he
 
 ## Publicación y distribución
 
-Usar la imagen PNG de 1080 × 1350 píxeles. Descripción accesible sugerida para la imagen — En el ejemplo, Stripe transmite el pedido y el adquirente liquida al comercio. La pasarela necesita autorización previa del BCE. GP 2 propone comprobar la resolución antes de habilitar el servicio.
-
 El enlace permanente figura en [[README]]. Se pudo contrastar el contenido mediante la vista incrustada de X. La página directa puede exigir inicio de sesión. Verificar el acceso de otro grupo al recurso compartido en Teams. No compartir claves, transacciones ni documentos internos reales.
 
-**Mensaje para Teams**
-
-> GP 2 comparte su expediente de debida diligencia sobre Stripe en Ecuador. Descarguen y extraigan el ZIP. Abran la carpeta en Obsidian y sigan la fila 01 desde el proceso hasta la prueba de autorización. Para discutir en clase, ¿qué cambiaría si la plataforma también recaudara el dinero de cada comercio?
-
-Compartir en Teams una copia accesible a los otros grupos, respetando la privacidad de los integrantes. Entregar la copia con nombres completos en Moodle. Ambos envíos están pendientes de confirmación.
 
 [[N08-Pagos]] · [[V01-Permiso]] · [[Guion]] · [[Fuentes]]

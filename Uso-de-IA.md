@@ -19,6 +19,6 @@ El contexto compartido resumía la consigna, la matriz de puntos y el escenario 
 
 Una interrupción de la sesión obligó a retomar las consultas. Cada ficha distingue los mensajes de seguimiento, fragmentos de respuesta usados y decisiones incorporadas. Los informes internos de control de calidad se conservan fuera de la entrega. El grupo debe contrastar las fuentes al defender el caso y evitar atribuir a Stripe la ejecución de los controles propuestos.
 
-**Revisión del 18 de diciembre de 2026.** Codex contrastó el informe y las exportaciones con las normas, el expediente y pruebas locales. Se incorporó el enlace de X facilitado por el usuario. Su decisión literal «priorizar H01» consta en las fichas principales. No se dispone de una confirmación separada sobre el bloqueo de la oferta, la configuración completa de los asistentes o la ratificación colectiva de cada recomendación.
+**Revisión del 18 de diciembre de 2026.** Codex contrastó el informe y las exportaciones con las normas, el expediente y pruebas locales. Se incorporó el enlace de X. La decisión de «priorizar H01» consta en las fichas principales. No se dispone de una confirmación separada sobre el bloqueo de la oferta, la configuración completa de los asistentes o la ratificación colectiva de cada recomendación.
 
 [[README]] · [[Ensayo]]

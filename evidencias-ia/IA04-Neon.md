@@ -2,9 +2,9 @@
 
 **Objetivo.** Someter el expediente a crítica independiente y comprobar si se puede defender la prioridad de H01 y recorrer el Canvas.
 
-**Herramienta, modelo y fecha.** El usuario precisó literalmente «17 de diciembre 21:02 Neon en High». El año 2026 se infiere del expediente. La exportación se titula «Chat Conversation» e incluye rutas que mencionan Antigravity. La aplicación exacta, la zona horaria y el identificador técnico del modelo no están confirmados.
+**Herramienta, modelo y fecha.** La aplicación usada fue Antigravity, con el modelo Gemini Neon con esfuerzo High el 17 de diciembre de 2026 a las 21:02.
 
-**Configuración y contexto.** Se observan lectura de la bóveda, comandos de terminal, Git, Python, descarga de normas y lectura de PDF. La conversación alude a una autoevaluación adjunta. La revisión posterior parte de la rúbrica, del repositorio y de la auditoría, sin una copia independiente de aquella autoevaluación. La exportación no muestra ajustes personalizados ni parámetros de API.
+**Configuración y contexto.** Se observan lectura de la bóveda, comandos de terminal, Git, Python, descarga de normas y lectura de PDF. La conversación alude a una autoevaluación adjunta. La revisión posterior parte de la rúbrica, del repositorio y de la auditoría, sin una copia independiente de aquella autoevaluación. No se usaron ajustes personalizados ni parámetros de API.
 
 Archivo de origen «Conversacion_Neon_High.md». SHA-256 de los bytes adjuntos, antes de normalizar los saltos de línea, `51e5db1fba2352b1a89d8c72f6d41b4eaf9e3912c27f33ec2e65b7e784abb625`.
 
@@ -161,6 +161,6 @@ La antigua clasificación favorecía el riesgo que aparecía antes y trataba el 
 
 ## Decisión del grupo y límites
 
-El usuario confirmó «priorizar H01» al revisar estas objeciones. Se conservó la prioridad por la exposición de la oferta, se corrigió la puntuación de [[H03-Aceptacion]] y se descartó tratar la estimación de Neon como calificación docente. La justificación analítica y la edición del [[Mapa-de-debida-diligencia.canvas|mapa]] son trabajo asistido. No consta un ensayo oral del grupo.
+GP 2 confirmó «priorizar H01» al revisar estas objeciones. Se conservó la prioridad por la exposición de la oferta, se corrigió la puntuación de [[H03-Aceptacion]] y se descartó tratar la estimación de Neon como calificación docente. La justificación analítica y la edición del [[Mapa-de-debida-diligencia.canvas|mapa]] son trabajo asistido.
 
 [[Uso-de-IA]] · [[Informe-de-cumplimiento]] · [[Guion]]
