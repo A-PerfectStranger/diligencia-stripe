@@ -1,0 +1,581 @@
+{
+  "nodes": [
+    {
+      "id": "968114011d5eccbd",
+      "type": "group",
+      "label": "00 · Stripe en Ecuador",
+      "color": "#6164BD",
+      "x": -405,
+      "y": -65,
+      "width": 4200,
+      "height": 467
+    },
+    {
+      "id": "08e7cd73bc8fb1e6",
+      "type": "group",
+      "label": "01 · Pasarela",
+      "color": "#B55731",
+      "x": -405,
+      "y": 530,
+      "width": 4200,
+      "height": 467
+    },
+    {
+      "id": "44e73d1d3fe74cd3",
+      "type": "group",
+      "label": "02 · Datos",
+      "color": "#11847C",
+      "x": -405,
+      "y": 1125,
+      "width": 4200,
+      "height": 467
+    },
+    {
+      "id": "04e3785d6bec670a",
+      "type": "group",
+      "label": "03 · Alta",
+      "color": "#386DB6",
+      "x": -405,
+      "y": 1720,
+      "width": 4200,
+      "height": 467
+    },
+    {
+      "id": "4cd8a41e14780ddd",
+      "type": "group",
+      "label": "04 · Otros deberes",
+      "color": "#795991",
+      "x": -405,
+      "y": 2315,
+      "width": 4200,
+      "height": 467
+    },
+    {
+      "id": "2b7814d3fca2e99e",
+      "type": "file",
+      "file": "README.md",
+      "color": "#6164BD",
+      "x": 0,
+      "y": 0,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "f4b9451e65186a0f",
+      "type": "file",
+      "file": "empresa/E01-Stripe.md",
+      "color": "#6164BD",
+      "x": 825,
+      "y": 0,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "c876e4ec6c6c5db9",
+      "type": "file",
+      "file": "hallazgos/D01-Prioridad.md",
+      "color": "#6164BD",
+      "x": 1650,
+      "y": 0,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "1229b97504880d5c",
+      "type": "file",
+      "file": "hallazgos/C01-Caso.md",
+      "color": "#6164BD",
+      "x": 2475,
+      "y": 0,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "dd5e2f140e71d016",
+      "type": "file",
+      "file": "Fuentes.md",
+      "color": "#6164BD",
+      "x": 3300,
+      "y": 0,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "6037fe09314f8ed3",
+      "type": "file",
+      "file": "empresa/P01-Pasarela.md",
+      "color": "#B55731",
+      "x": 0,
+      "y": 595,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "f3a7f797492ae8c9",
+      "type": "file",
+      "file": "normativa/N08-Pagos.md",
+      "color": "#B55731",
+      "x": 825,
+      "y": 595,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "173013b1fb7065e9",
+      "type": "file",
+      "file": "hallazgos/H01-Habilitacion.md",
+      "color": "#B55731",
+      "x": 1650,
+      "y": 595,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "64c42497792d7266",
+      "type": "file",
+      "file": "acciones/A01-Acceso.md",
+      "color": "#B55731",
+      "x": 2475,
+      "y": 595,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "fb085eeade8e7304",
+      "type": "file",
+      "file": "evidencias/V01-Permiso.md",
+      "color": "#B55731",
+      "x": 3300,
+      "y": 595,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "d20d01c01a3982cc",
+      "type": "file",
+      "file": "empresa/P02-Datos.md",
+      "color": "#11847C",
+      "x": 0,
+      "y": 1190,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "155b192368790cb0",
+      "type": "file",
+      "file": "normativa/N02-Datos.md",
+      "color": "#11847C",
+      "x": 825,
+      "y": 1190,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "4f8f88110bfcdf59",
+      "type": "file",
+      "file": "hallazgos/H02-Transferencia.md",
+      "color": "#11847C",
+      "x": 1650,
+      "y": 1190,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "c350bd3c6df5808d",
+      "type": "file",
+      "file": "acciones/A02-Destinos.md",
+      "color": "#11847C",
+      "x": 2475,
+      "y": 1190,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "9a382218c3e560b6",
+      "type": "file",
+      "file": "evidencias/V02-Trazas.md",
+      "color": "#11847C",
+      "x": 3300,
+      "y": 1190,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "d69b58b56e99ed84",
+      "type": "file",
+      "file": "empresa/P03-Alta.md",
+      "color": "#386DB6",
+      "x": 0,
+      "y": 1785,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "768d723dcf23a01c",
+      "type": "file",
+      "file": "normativa/N03-Comercio.md",
+      "color": "#386DB6",
+      "x": 825,
+      "y": 1785,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "f44d56fd6067b7e5",
+      "type": "file",
+      "file": "hallazgos/H03-Aceptacion.md",
+      "color": "#386DB6",
+      "x": 1650,
+      "y": 1785,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "9bd0cb481ff690fb",
+      "type": "file",
+      "file": "acciones/A03-Versiones.md",
+      "color": "#386DB6",
+      "x": 2475,
+      "y": 1785,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "472a800074c641d0",
+      "type": "file",
+      "file": "evidencias/V03-Prueba.md",
+      "color": "#386DB6",
+      "x": 3300,
+      "y": 1785,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "d7e608b6fff06881",
+      "type": "file",
+      "file": "normativa/N04-Transparencia.md",
+      "color": "#795991",
+      "x": 0,
+      "y": 2380,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "764a9ec14f4f0483",
+      "type": "file",
+      "file": "normativa/N06-Contratos.md",
+      "color": "#795991",
+      "x": 825,
+      "y": 2380,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "c8ad89dee7f97f0b",
+      "type": "file",
+      "file": "normativa/N05-Software.md",
+      "color": "#795991",
+      "x": 1650,
+      "y": 2380,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "c4c348f6c72bfd53",
+      "type": "file",
+      "file": "normativa/N01-COIP.md",
+      "color": "#795991",
+      "x": 2475,
+      "y": 2380,
+      "width": 420,
+      "height": 355
+    },
+    {
+      "id": "4e8b9881961241a3",
+      "type": "file",
+      "file": "normativa/N07-Ciberseguridad.md",
+      "color": "#795991",
+      "x": 3300,
+      "y": 2380,
+      "width": 420,
+      "height": 355
+    }
+  ],
+  "edges": [
+    {
+      "id": "078db99f8321dba8",
+      "fromNode": "2b7814d3fca2e99e",
+      "toNode": "f4b9451e65186a0f",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#6164BD",
+      "label": "presenta a"
+    },
+    {
+      "id": "65926212bb17e56d",
+      "fromNode": "f4b9451e65186a0f",
+      "toNode": "c876e4ec6c6c5db9",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#6164BD",
+      "label": "decide sobre"
+    },
+    {
+      "id": "c17a15d8e565460f",
+      "fromNode": "c876e4ec6c6c5db9",
+      "toNode": "1229b97504880d5c",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#6164BD",
+      "label": "aplica el caso"
+    },
+    {
+      "id": "7f6d4bf994b3e6e3",
+      "fromNode": "1229b97504880d5c",
+      "toNode": "dd5e2f140e71d016",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#6164BD",
+      "label": "se apoya en"
+    },
+    {
+      "id": "36ceef3da996e18e",
+      "fromNode": "6037fe09314f8ed3",
+      "toNode": "f3a7f797492ae8c9",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#B55731",
+      "label": "se rige por"
+    },
+    {
+      "id": "1f9fd10655c6828a",
+      "fromNode": "f3a7f797492ae8c9",
+      "toNode": "173013b1fb7065e9",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#B55731",
+      "label": "fundamenta"
+    },
+    {
+      "id": "e506e8952645dc9f",
+      "fromNode": "173013b1fb7065e9",
+      "toNode": "64c42497792d7266",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#B55731",
+      "label": "se mitiga con"
+    },
+    {
+      "id": "1e8029cb600c0b3e",
+      "fromNode": "64c42497792d7266",
+      "toNode": "fb085eeade8e7304",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#B55731",
+      "label": "se prueba con"
+    },
+    {
+      "id": "c4f6ecfc018f9849",
+      "fromNode": "d20d01c01a3982cc",
+      "toNode": "155b192368790cb0",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#11847C",
+      "label": "se rige por"
+    },
+    {
+      "id": "862ecb9b5747b021",
+      "fromNode": "155b192368790cb0",
+      "toNode": "4f8f88110bfcdf59",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#11847C",
+      "label": "fundamenta"
+    },
+    {
+      "id": "28240e0231d7f6ea",
+      "fromNode": "4f8f88110bfcdf59",
+      "toNode": "c350bd3c6df5808d",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#11847C",
+      "label": "se mitiga con"
+    },
+    {
+      "id": "cba590544db56c4a",
+      "fromNode": "c350bd3c6df5808d",
+      "toNode": "9a382218c3e560b6",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#11847C",
+      "label": "se prueba con"
+    },
+    {
+      "id": "fa71efa791deff6c",
+      "fromNode": "d69b58b56e99ed84",
+      "toNode": "768d723dcf23a01c",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#386DB6",
+      "label": "se rige por"
+    },
+    {
+      "id": "89b1e138816c71a3",
+      "fromNode": "768d723dcf23a01c",
+      "toNode": "f44d56fd6067b7e5",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#386DB6",
+      "label": "fundamenta"
+    },
+    {
+      "id": "a025cba0840a58a8",
+      "fromNode": "f44d56fd6067b7e5",
+      "toNode": "9bd0cb481ff690fb",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#386DB6",
+      "label": "se mitiga con"
+    },
+    {
+      "id": "e84fe742084a20be",
+      "fromNode": "9bd0cb481ff690fb",
+      "toNode": "472a800074c641d0",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#386DB6",
+      "label": "se prueba con"
+    },
+    {
+      "id": "21c0c411d4032f51",
+      "fromNode": "2b7814d3fca2e99e",
+      "toNode": "6037fe09314f8ed3",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#B55731",
+      "label": "parte de"
+    },
+    {
+      "id": "f3aa5d9857616504",
+      "fromNode": "c876e4ec6c6c5db9",
+      "toNode": "173013b1fb7065e9",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#B55731",
+      "label": "prioriza"
+    },
+    {
+      "id": "c1878ce88efe7cb5",
+      "fromNode": "6037fe09314f8ed3",
+      "toNode": "d20d01c01a3982cc",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#11847C",
+      "label": "genera datos"
+    },
+    {
+      "id": "5c6d7e20d8c91742",
+      "fromNode": "d20d01c01a3982cc",
+      "toNode": "d69b58b56e99ed84",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#386DB6",
+      "label": "incluye el alta"
+    },
+    {
+      "id": "6fe6167133573d00",
+      "fromNode": "764a9ec14f4f0483",
+      "toNode": "d7e608b6fff06881",
+      "fromSide": "left",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#795991",
+      "label": "si hay delegación"
+    },
+    {
+      "id": "67040531e30250a8",
+      "fromNode": "768d723dcf23a01c",
+      "toNode": "764a9ec14f4f0483",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#795991",
+      "label": "rige la forma"
+    },
+    {
+      "id": "e0ba9d771222cadc",
+      "fromNode": "764a9ec14f4f0483",
+      "toNode": "c8ad89dee7f97f0b",
+      "fromSide": "right",
+      "toSide": "left",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#795991",
+      "label": "regula el uso"
+    },
+    {
+      "id": "14d63a2c4d2624a5",
+      "fromNode": "472a800074c641d0",
+      "toNode": "4e8b9881961241a3",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#795991",
+      "label": "exige seguridad"
+    },
+    {
+      "id": "2df523a4d69d83b9",
+      "fromNode": "4e8b9881961241a3",
+      "toNode": "c4c348f6c72bfd53",
+      "fromSide": "left",
+      "toSide": "right",
+      "fromEnd": "none",
+      "toEnd": "arrow",
+      "color": "#795991",
+      "label": "mitiga riesgos"
+    }
+  ]
+}
