@@ -1,0 +1,14 @@
+/* Solo cambia la vista lejana del mapa. Las tarjetas conservan el nombre del archivo. */
+.workspace-leaf-content[data-type="canvas"] .canvas-node-placeholder {
+    font-size: 55px;
+    line-height: 1.23;
+    text-align: center;
+    white-space: normal;
+    text-wrap: balance;
+    overflow-wrap: normal;
+    padding: 0 8px;
+    font-weight: 650;
+}
+.workspace-leaf-content[data-type="canvas"] .canvas-node-container {
+    border-radius: 14px;
+}

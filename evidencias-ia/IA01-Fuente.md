@@ -44,8 +44,10 @@ Mantendría cerrada la oferta hasta comprobar el permiso de la sociedad local. F
 2. La lectura del [Código Orgánico Monetario y Financiero, libro I, arts. 109.1 y 113](https://www.bce.fin.ec/wp-content/uploads/BCE/normativa/Codigo-Organico-Monetario-Financiero-Libro-1.pdf) confirmó la expresión «que ofrezcan u operen». El art. 113 prevé suspensión inmediata y multa con actualización. El dato base no acredita el máximo reajustado a la fecha de una futura infracción.
 3. Los [arts. 4 y 13–14 de BCE-GG-024-2024](https://www.bce.fin.ec/wp-content/uploads/BCE/sistemas_auxiliares/BCE-GG-024-2024.pdf) separan requisitos, autorización y registro. Una solicitud, un certificado de seguridad o la habilitación del adquirente no suplen el acto para la operadora.
 
-## Decisión incorporada por GP 2
+## Resultado incorporado al expediente
 
-La propuesta inicial solo explicitaba el cierre de producción. Extendimos el bloqueo a la oferta y al alta en [[A01-Acceso]] y descartamos publicar una cuantía máxima actual sin respaldo actualizado. En [[V01-Permiso]] exigimos contrastar la resolución con el catastro y con el sistema efectivamente configurado.
+La propuesta inicial solo explicitaba el cierre de producción. La revisión extendió el bloqueo a la oferta y al alta en [[A01-Acceso]] y descartó publicar una cuantía máxima actual sin respaldo actualizado. En [[V01-Permiso]] se exige contrastar la resolución con el catastro y con el sistema efectivamente configurado.
+
+El art. 90.3 también prevé la sucursal registrada. El supuesto local es una elección del caso. La confirmación humana se limita a priorizar H01, como se registra en [[IA03-Astra]].
 
 [[N08-Pagos]] · [[Uso-de-IA]] · [[README]]

@@ -18,6 +18,8 @@ Ejemplo de diseño con un pedido ficticio de **USD 40**. Solo se permitirían en
 4. **Pasarela → comercio.** Además de consultar el estado, el comercio verifica la autenticidad del aviso y descarta entregas duplicadas según [Stripe · Handle duplicate events y Verify events are sent from Stripe](https://docs.stripe.com/webhooks).
 5. **Adquirente → comercio.** El adquirente liquida directamente al comercio. El aviso técnico y la liquidación bancaria dejan rastros distintos.
 
+**Autenticación.** En la variante con tarjeta vinculada, comprobar la autenticación del alta de tarjeta aunque el importe sea mínimo. Sin vinculación, el emisor debe autenticar antes del pago web. Preservar el resultado y la referencia del emisor, sin guardar secretos. La autenticación del titular, la autorización del cargo y el abono son hechos distintos. Véanse [[N07-Ciberseguridad]] y [[V01-Permiso]], norma de tarjetas, arts. 17 y 28.
+
 ## Qué falta demostrar
 
 Solicitar a Operaciones el convenio de afiliación, las cuentas de destino y una conciliación simulada que conecte pedido, autorización y liquidación. Si el dinero pasa por una cuenta concentradora de Stripe EC, hay que reclasificar el modelo. Para controlar el lanzamiento, Ingeniería separaría claves y entornos, como documenta [Stripe · Sandbox versus live mode](https://docs.stripe.com/keys). Esta posibilidad técnica no demuestra que el bloqueo exista.

@@ -1,29 +1,19 @@
-"""Regenera el mapa de EC-1 según JSON Canvas 1.0. Reemplaza la edición manual."""
+"""Regenera el mapa de EC-1 según JSON Canvas 1.0. Protege las modificaciones manuales."""
 import hashlib
 import json
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 MAPA = "Mapa-de-debida-diligencia.canvas"
-# Cada fila tiene su propio color, nombre y número. El orden marca la lectura.
-FILAS = [
-    ("00 · Stripe en Ecuador", "#6164BD", [
-        "README", "empresa/E01-Stripe", "hallazgos/D01-Prioridad",
-        "hallazgos/C01-Caso", "Fuentes"]),
-    ("01 · Pasarela", "#B55731", [
-        "empresa/P01-Pasarela", "normativa/N08-Pagos", "hallazgos/H01-Habilitacion",
-        "acciones/A01-Acceso", "evidencias/V01-Permiso"]),
-    ("02 · Datos", "#11847C", [
-        "empresa/P02-Datos", "normativa/N02-Datos", "hallazgos/H02-Transferencia",
-        "acciones/A02-Destinos", "evidencias/V02-Trazas"]),
-    ("03 · Alta", "#386DB6", [
-        "empresa/P03-Alta", "normativa/N03-Comercio", "hallazgos/H03-Aceptacion",
-        "acciones/A03-Versiones", "evidencias/V03-Prueba"]),
-    ("04 · Otros deberes", "#795991", [
-        "normativa/N04-Transparencia", "normativa/N06-Contratos",
-        "normativa/N05-Software", "normativa/N01-COIP", "normativa/N07-Ciberseguridad"]),
+COLORES = ["#6164BD", "#B55731", "#11847C", "#386DB6", "#795991"]
+RUTAS = [
+    ["empresa/P01-Pasarela", "normativa/N08-Pagos", "hallazgos/H01-Habilitacion",
+     "acciones/A01-Acceso", "evidencias/V01-Permiso"],
+    ["empresa/P02-Datos", "normativa/N02-Datos", "hallazgos/H02-Transferencia",
+     "acciones/A02-Destinos", "evidencias/V02-Trazas"],
+    ["empresa/P03-Alta", "normativa/N03-Comercio", "hallazgos/H03-Aceptacion",
+     "acciones/A03-Versiones", "evidencias/V03-Prueba"],
 ]
-RUTAS = [archivos for _, _, archivos in FILAS[1:4]]
 
 
 def clave(nombre):
@@ -32,46 +22,76 @@ def clave(nombre):
 
 def generar():
     grupos, notas, flechas = [], [], []
-    ancho, alto, salto_x, salto_y = 420, 355, 825, 595
-    for i, (titulo, color, archivos) in enumerate(FILAS):
-        y = i * salto_y
+    ancho, alto, paso, fila = 475, 315, 860, 700
+    titulos = ["Marco conexo", "Proceso", "Norma", "Riesgo", "Acción", "Evidencia", "Caso comparable"]
+    inicio = ["README", "empresa/E01-Stripe", "hallazgos/D01-Prioridad", "Fuentes", "exposicion/Guion"]
+    pie = ["normativa/N05-Software", "normativa/N06-Contratos", RUTAS[1][2], inicio[2], RUTAS[2][2]]
+    otras = ["normativa/N07-Ciberseguridad", "normativa/N01-COIP", "normativa/N04-Transparencia"]
+    ids = {}
+
+    def grupo(titulo, x, y, w, h, color):
         grupos.append(dict(id=clave(titulo), type="group", label=titulo, color=color,
-                           x=-405, y=y-65, width=4*salto_x+ancho+480, height=alto+112))
-        for j, ruta in enumerate(archivos):
-            notas.append(dict(id=clave(ruta), type="file", file=ruta+".md", color=color,
-                              x=j*salto_x, y=y, width=ancho, height=alto))
+                           x=x-42, y=y-65, width=w+84, height=h+110))
 
-    def unir(fila, columna, destino, posicion, texto):
-        origen = clave(FILAS[fila][2][columna])
-        final = clave(FILAS[destino][2][posicion])
-        if fila != destino:
-            lados = ("bottom", "top")
-        elif columna < posicion:
-            lados = ("right", "left")
+    def ficha(i, j, ruta):
+        # El caso, la decisión y algunos hallazgos se reutilizan sin duplicar archivos.
+        ids[i,j] = clave(f"{i}/{j}/{ruta}")
+        notas.append(dict(id=ids[i,j], type="file", file=ruta+".md", color=COLORES[i],
+                          x=j*paso, y=i*fila, width=ancho, height=alto))
+
+    for i, inicio_x, titulo, archivos in [
+        (0, 1, "00 · Abrir y decidir", inicio),
+        (4, 0, "04 · Licencia", pie[:2]),
+        (4, 4, "05 · Otras prioridades", pie[2:]),
+    ]:
+        grupo(titulo, inicio_x*paso, i*fila, paso*(len(archivos)-1)+ancho, alto, COLORES[i])
+        for j, ruta in enumerate(archivos, inicio_x):
+            ficha(i, j, ruta)
+    for j, titulo in enumerate(titulos):
+        grupo(titulo, j*paso, fila, ancho, 2*fila+alto, "#60718B")
+    for i, ruta in enumerate(RUTAS, 1):
+        for j, archivo in enumerate([otras[i-1], *ruta, "hallazgos/C01-Caso"]):
+            ficha(i, j, archivo)
+
+    def unir(i, j, k, l, texto):
+        a, b = ids[i,j], ids[k,l]
+        if i == k:
+            lados = ("right", "left") if j < l else ("left", "right")
         else:
-            lados = ("left", "right")
-        flechas.append(dict(id=clave(origen+final), fromNode=origen, toNode=final,
+            lados = ("bottom", "top") if i < k else ("top", "bottom")
+        flechas.append(dict(id=clave(a+b), fromNode=a, toNode=b,
                             fromSide=lados[0], toSide=lados[1], fromEnd="none",
-                            toEnd="arrow", color=FILAS[destino][1], label=texto))
+                            toEnd="arrow", color=COLORES[k], label=texto))
 
-    for j, texto in enumerate(["presenta a", "decide sobre", "aplica el caso", "se apoya en"]):
-        unir(0, j, 0, j+1, texto)
+    unir(0, 1, 0, 2, "presenta")
+    unir(0, 2, 0, 3, "motiva")
+    unir(0, 3, 0, 4, "cita")
+    unir(0, 5, 0, 4, "abre")
     for i in range(1, 4):
-        for j, texto in enumerate(["se rige por", "fundamenta", "se mitiga con", "se prueba con"]):
+        unir(i, 1, i, 0, ["", "exige", "remite a", "nexo público"][i])
+        for j, texto in enumerate(["se rige por", "sustenta", "se trata con", "se prueba con"], 1):
             unir(i, j, i, j+1, texto)
-    unir(0, 0, 1, 0, "parte de")
-    unir(0, 2, 1, 2, "prioriza")
-    unir(1, 0, 2, 0, "genera datos")
-    unir(2, 0, 3, 0, "incluye el alta")
-    unir(4, 1, 4, 0, "si hay delegación")
-    unir(3, 1, 4, 1, "rige la forma")
-    unir(4, 1, 4, 2, "regula el uso")
-    unir(3, 4, 4, 4, "exige seguridad")
-    unir(4, 4, 4, 3, "mitiga riesgos")
+        unir(i, 6, i, 5, "inspira")
+    unir(0, 3, 1, 3, "prioriza")
+    unir(0, 1, 1, 1, "describe")
+    unir(0, 5, 1, 5, "muestra")
+    unir(1, 1, 2, 1, "genera")
+    unir(3, 1, 2, 1, "aporta")
+    unir(3, 1, 4, 1, "se rige por")
+    unir(4, 1, 4, 0, "pacta uso")
+    unir(4, 5, 4, 4, "evalúa")
+    unir(4, 5, 4, 6, "evalúa")
     return {"nodes": grupos + notas, "edges": flechas}
 
 
 if __name__ == "__main__":
-    contenido = json.dumps(generar(), ensure_ascii=False, indent=2)
-    (RAIZ / MAPA).write_text(contenido + "\n", encoding="utf-8")
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--reemplazar", action="store_true", help="sobrescribe cambios manuales")
+    args = parser.parse_args()
+    contenido = json.dumps(generar(), ensure_ascii=False, indent=2) + "\n"
+    ruta = RAIZ / MAPA
+    if ruta.exists() and ruta.read_text(encoding="utf-8") != contenido and not args.reemplazar:
+        parser.error("Canvas diferente. Guarda una copia antes de usar --reemplazar.")
+    ruta.write_text(contenido, encoding="utf-8")
     print(f"Generado {MAPA}")

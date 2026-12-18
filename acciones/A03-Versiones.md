@@ -11,8 +11,10 @@
 
 Ver [[N03-Comercio]], Código de Comercio, arts. 243–246, y Ley de Comercio Electrónico, arts. 3, 8 y 46. Una casilla por sí sola no acredita una firma electrónica certificada.
 
+Como control propuesto, custodiar una copia de escritura única bajo una cuenta independiente de Producto y sellar el manifiesto de cada alta con un tercero. Verificar el aviso de privacidad antes de la captura de datos y alertar al canal anterior si se reemplaza la dirección de contacto. El art. 12 de la LOPDP fundamenta la información. [[C01-Caso]] explica la elección de las pruebas adicionales.
+
 ## Si cambia un anexo
 
 Para remisiones admisibles usar enlaces directos de contenido fijo. Al modificarlo, destacar diferencias, enlazar visiblemente la versión anterior y comunicar el cambio. Como control de EC-1, requerir nueva aceptación antes de aplicar la nueva tarifa. Conservar ambas versiones para [[V03-Prueba]].
 
-[[README]] · [[Fuentes]]
+[[Responsables]] · [[README]] · [[Fuentes]]

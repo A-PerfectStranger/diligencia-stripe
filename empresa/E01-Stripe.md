@@ -10,11 +10,17 @@ El objeto de la diligencia es la pasarela para cobros con tarjeta. Tomamos como 
 
 ## Qué se puede afirmar sobre Ecuador
 
-Consulta de los catálogos públicos del 17 de diciembre de 2026 (UTC).
+Consulta de los catálogos públicos del 18 de diciembre de 2026 (UTC).
 
 - **Alta de un comercio local.** En [Stripe · Global availability](https://stripe.com/global) Ecuador no figura en la lista de países y regiones admitidos. Constituir una sociedad estadounidense mediante Atlas cambiaría la entidad analizada. La página comercial por sí sola tampoco resuelve si existe una autorización del Banco Central del Ecuador.
 - **Compra desde Ecuador.** Esa misma página permite distinguir el país del comercio del país del comprador. Un negocio en un mercado admitido podría vender a alguien en Ecuador. La aprobación de cualquier tarjeta concreta depende del flujo de autorización descrito en [Stripe · How cards work, Payment flow](https://docs.stripe.com/payments/cards/overview).
 - **Otro producto.** Ecuador sí figura entre los países elegibles para solicitar acceso a la prueba privada de saldos en monedas digitales estables en [Stripe Treasury · Availability, Other eligible countries](https://docs.stripe.com/treasury/stablecoins). Esta mención se limita a ese producto. No acredita acceso general, habilitación local ni licitud de una operación concreta.
+
+## Qué cambia respecto de otros mercados
+
+**Condiciones publicadas por Stripe.** En [México, entidad contratante](https://stripe.com/mx/legal/ssa), Stripe Payments México, S. de R.L. de C.V. se identifica en el acuerdo y los [términos regionales, § 5.1](https://stripe.com/mx/legal/ssa-services-terms) describen a Stripe como agregador o adquirente. En [Brasil](https://stripe.com/br/legal/ssa) figura Stripe Brasil Soluções de Pagamento – Instituição de Pagamento Ltda. Los [§§ 5.1–5.2](https://stripe.com/br/legal/ssa-services-terms) distinguen su condición de la posible subadquirencia del usuario. No hay un único modelo regional que se pueda trasladar sin revisar el contrato. EC-1 aísla la transmisión para evaluar si exige permiso por sí sola. Si se reciben las liquidaciones o se asume la adquirencia, cambian título y capital en [[N08-Pagos]].
+
+**Activos y alcance.** [Elements](https://docs.stripe.com/payments/elements) ofrece componentes de interfaz con Stripe.js. El [SDK stripe-node](https://raw.githubusercontent.com/stripe/stripe-node/master/LICENSE) identifica a Stripe, Inc. entre los titulares del aviso de autor. Distinguir bibliotecas redistribuidas de infraestructura remota en [[N05-Software]]. [Stripe, Security at Stripe](https://docs.stripe.com/security) declara PCI Service Provider Level 1 y reportes SOC 1 y SOC 2 tipo II anuales. Solicitar informe, entidad, período y exclusiones. No se ha verificado un certificado ISO 27001 ni la cobertura de una entidad ecuatoriana. La arquitectura interna y la relación societaria con la eventual operadora requieren confirmación.
 
 ## Qué suponemos para EC-1
 
